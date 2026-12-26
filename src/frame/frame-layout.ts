@@ -1,0 +1,31 @@
+// Pure docked-panel and sidebar sizing, testable without a browser DOM.
+
+import { z } from "zod";
+
+export const ARTICLE_COLUMN_CH = 74;
+export const SIDEBAR_PLUS_ARTICLE_CH = 107;
+export const MIN_AI_PANEL_WIDTH = 320;
+
+// Stored width read with Number(); non-numeric and non-positive results
+// are rejected by the sizing below.
+const savedWidthSchema = z.string().transform((raw) => Number(raw));
+
+export const parseSavedWidth = (raw: string | null): number | null =>
+  raw === null ? null : savedWidthSchema.parse(raw);
+
+export const computeTargetAiPanelWidth = (
+  savedWidth: number | null,
+  viewportWidth: number,
+  articleColumnWidthPx: number,
+): number => {
+  if (savedWidth !== null && Number.isFinite(savedWidth) && savedWidth > 0) {
+    return savedWidth;
+  }
+  return Math.max(MIN_AI_PANEL_WIDTH, viewportWidth - articleColumnWidthPx);
+};
+
+export const doesSidebarFit = (
+  aiPanelWidthPx: number,
+  viewportWidth: number,
+  sidebarPlusArticleWidthPx: number,
+): boolean => aiPanelWidthPx > 0 && aiPanelWidthPx + sidebarPlusArticleWidthPx <= viewportWidth;

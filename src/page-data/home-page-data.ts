@@ -1,0 +1,52 @@
+import type { ReactNode } from "react";
+import { getEntries, specialPage } from "../pipeline/content.ts";
+import { memoize } from "../platform/memoize.ts";
+import { renderEntry } from "../pipeline/render-entry.ts";
+import SiteLink from "../view/SiteLink.ts";
+import { type UiStrings, getUiStrings } from "../i18n/ui.ts";
+import { homeListing } from "./home-listing.ts";
+import type { PageEntry } from "../pipeline/content.ts";
+import type { AlternateLink } from "../routing/urls.ts";
+import type { ListedPage } from "./home-listing.ts";
+import { type FooterData, footerData } from "./page-data-shared.ts";
+
+export interface HomePageData {
+  ui: UiStrings;
+  languageLinks: AlternateLink[];
+  canonical: string;
+  xDefaultHref: string;
+  listedPages: ListedPage[];
+  footer: FooterData;
+  body: ReactNode;
+  hasMath: boolean;
+}
+
+// One language's home page: article list, body from the Home special page
+// (empty when none exists in the language), and footer; its edit link
+// names the original's language for a translation.
+export const buildHomePageData = async (
+  entries: PageEntry[],
+  lang: string,
+): Promise<HomePageData> => {
+  const ui = getUiStrings(lang);
+  const listing = homeListing(entries, lang);
+
+  const home = specialPage(entries, "Home", lang, lang);
+
+  const rendered = home ? await renderEntry(home, SiteLink) : undefined;
+  return {
+    ui,
+    languageLinks: listing.languageLinks,
+    canonical: listing.canonical,
+    xDefaultHref: listing.xDefaultHref,
+    listedPages: listing.listedPages,
+    footer: await footerData(entries, lang, "Home", listing.editLabel),
+    body: rendered?.body,
+    hasMath: rendered?.hasMath ?? false,
+  };
+};
+
+export const homePageData = memoize(
+  (lang: string) => buildHomePageData(getEntries(), lang),
+  (lang) => lang,
+);

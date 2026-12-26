@@ -1,0 +1,40 @@
+"use client";
+
+import { useEffect } from "react";
+import { getUiStrings } from "../../i18n/ui";
+import { defaultLanguage } from "../../site-language";
+
+// The page's error boundary: a rendering failure leaves the layout standing
+// and puts this in the page's place. The language is the default one: the
+// failing page's is not known here.
+export default function Error({
+  error,
+  reset,
+}: {
+  error: Error & { digest?: string };
+  reset: () => void;
+}) {
+  const ui = getUiStrings(defaultLanguage);
+  useEffect(() => {
+    console.error(error);
+  }, [error]);
+
+  return (
+    <article>
+      <header className="relative">
+        <h1 className="text-4xl font-extrabold">{ui.errorTitle}</h1>
+      </header>
+      <div className="prose mx-auto mt-8 w-full">
+        <p>
+          <button
+            type="button"
+            className="cursor-pointer underline underline-offset-2"
+            onClick={reset}
+          >
+            {ui.errorRetry}
+          </button>
+        </p>
+      </div>
+    </article>
+  );
+}

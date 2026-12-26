@@ -1,0 +1,71 @@
+// The article header's two buttons in the built site: the launcher at the date
+// row's right end on an article (the title's on the home), and the contents
+// toggle at the title's head, small and centred on its text.
+
+import { expect, test } from "@playwright/test";
+
+const articlePath = "/Wikinder.html";
+const launcher = 'button[aria-label="AI"]';
+
+test("the launcher stands at the date row's right end on an article page", async ({ page }) => {
+  await page.setViewportSize({ width: 1200, height: 900 });
+  await page.goto(articlePath);
+  const launcherBox = await page.locator(launcher).boundingBox();
+  const metaBox = await page.locator("article header p").first().boundingBox();
+  const headerBox = await page.locator("article header").boundingBox();
+  if (launcherBox === null || metaBox === null || headerBox === null) {
+    throw new Error("the header's parts have no boxes");
+  }
+  const launcherCentre = launcherBox.y + launcherBox.height / 2;
+  const metaCentre = metaBox.y + metaBox.height / 2;
+  expect(Math.abs(launcherCentre - metaCentre)).toBeLessThanOrEqual(3);
+  expect(
+    Math.abs(launcherBox.x + launcherBox.width - (headerBox.x + headerBox.width)),
+  ).toBeLessThanOrEqual(2);
+});
+
+test("the launcher stays at the title's right end on the home page", async ({ page }) => {
+  await page.setViewportSize({ width: 1200, height: 900 });
+  await page.goto("/");
+  const launcherBox = await page.locator(launcher).boundingBox();
+  const headerBox = await page.locator("article header").boundingBox();
+  if (launcherBox === null || headerBox === null) {
+    throw new Error("the header's parts have no boxes");
+  }
+  expect(Math.abs(launcherBox.y - headerBox.y)).toBeLessThanOrEqual(2);
+  expect(
+    Math.abs(launcherBox.x + launcherBox.width - (headerBox.x + headerBox.width)),
+  ).toBeLessThanOrEqual(2);
+});
+
+test("the contents icon is 0.6em, centred on the title's text", async ({ page }) => {
+  await page.setViewportSize({ width: 500, height: 900 });
+  await page.goto(articlePath);
+  const icon = page.locator("article header h1 button svg").first();
+  await icon.waitFor({ state: "visible" });
+  const measured = await page.evaluate(() => {
+    const title = document.querySelector("article header h1");
+    const iconElement = document.querySelector("article header h1 button svg");
+    if (title === null || iconElement === null) {
+      throw new Error("the title or the icon is gone");
+    }
+    const textNode = [...title.childNodes].find(
+      (node) => node.nodeType === 3 && (node.textContent ?? "").trim() !== "",
+    );
+    if (textNode === undefined) {
+      throw new Error("the title has no text");
+    }
+    const range = document.createRange();
+    range.selectNodeContents(textNode);
+    const textRect = range.getBoundingClientRect();
+    const iconRect = iconElement.getBoundingClientRect();
+    return {
+      iconWidth: iconRect.width,
+      fontSize: Number.parseFloat(getComputedStyle(title).fontSize),
+      iconCentre: iconRect.top + iconRect.height / 2,
+      textCentre: textRect.top + textRect.height / 2,
+    };
+  });
+  expect(Math.abs(measured.iconWidth / measured.fontSize - 0.6)).toBeLessThanOrEqual(0.02);
+  expect(Math.abs(measured.iconCentre - measured.textCentre)).toBeLessThanOrEqual(4);
+});

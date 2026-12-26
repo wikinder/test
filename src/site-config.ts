@@ -1,0 +1,90 @@
+import { z } from "zod";
+import { rawSite } from "./site-language.ts";
+// Site identity for routing and completeness checks. Importing this
+// module validates the real data/site.json.
+export interface SiteConfig {
+  name: string;
+  defaultLanguage: string;
+  supportedLanguages: string[];
+}
+
+// Validated site metadata: languages sorted, URL trailing slashes stripped.
+export interface SiteMetadata {
+  name: string;
+  url: string;
+  wikiUrl: string;
+  language: string;
+  languages: readonly string[];
+}
+
+const siteSchema = z
+  .object({
+    name: z.string().min(1),
+    url: z.url({ protocol: /^https?$/u }),
+    wiki_url: z.url({ protocol: /^https?$/u }),
+    language: z.string().min(1),
+    languages: z.array(z.string().min(1)).min(1),
+  })
+  .strict()
+  .superRefine((site, context) => {
+    const parseUrl = (value: string): URL | null => {
+      try {
+        return new URL(value);
+      } catch {
+        // Malformed URLs are already reported by the schema; skip the extra
+        // checks.
+        return null;
+      }
+    };
+    for (const key of ["url", "wiki_url"] as const) {
+      const url = parseUrl(site[key]);
+      if (url !== null && (url.username || url.password || url.search || url.hash)) {
+        context.addIssue({
+          code: "custom",
+          path: [key],
+          message: "must not contain credentials, a query, or a fragment",
+        });
+      }
+    }
+    if (!site.languages.includes(site.language)) {
+      context.addIssue({
+        code: "custom",
+        path: ["languages"],
+        message: "must include the default language",
+      });
+    }
+    if (new Set(site.languages).size !== site.languages.length) {
+      context.addIssue({
+        code: "custom",
+        path: ["languages"],
+        message: "must not contain duplicates",
+      });
+    }
+  });
+
+export const parseSiteMetadata = (input: unknown): SiteMetadata => {
+  const parsed = siteSchema.safeParse(input);
+  if (!parsed.success) {
+    throw new Error(`data/site.json: ${parsed.error.message}`);
+  }
+
+  const { name, url, wiki_url, language, languages } = parsed.data;
+  return {
+    name,
+    url: url.replace(/\/$/u, ""),
+    wikiUrl: wiki_url.replace(/\/$/u, ""),
+    language,
+    languages: [...languages].sort(),
+  };
+};
+
+export const site = parseSiteMetadata(rawSite);
+
+export const siteConfig: SiteConfig = {
+  name: site.name,
+  defaultLanguage: site.language,
+  supportedLanguages: [...site.languages],
+};
+
+export const { defaultLanguage, supportedLanguages } = siteConfig;
+export const siteUrl = site.url;

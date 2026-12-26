@@ -1,0 +1,73 @@
+// Every exported page is served, and framed unless it is a redirect
+// stub. The file list comes from the export itself, so no page list is
+// maintained here.
+
+import path from "node:path";
+import { expect, test } from "@playwright/test";
+import { parse } from "parse5";
+import { htmlFiles } from "./out-files.ts";
+
+const outDir = path.join(import.meta.dirname, "..", "..", "out");
+
+const getUrl = (file: string): string => {
+  const segments = path
+    .relative(outDir, file)
+    .replace(/\.html$/u, "")
+    .split(path.sep);
+  if (segments[segments.length - 1] === "index") {
+    segments.pop();
+  }
+  return `/${segments.map(encodeURIComponent).join("/")}`;
+};
+
+interface ElementNode {
+  tagName?: string;
+  attrs?: { name: string; value: string }[];
+  childNodes?: unknown[];
+}
+
+const walk = function* walk(node: unknown): Generator<ElementNode> {
+  if (typeof node !== "object" || node === null) {
+    return;
+  }
+  const element = node as ElementNode;
+  yield element;
+  for (const child of element.childNodes ?? []) {
+    yield* walk(child);
+  }
+};
+
+const isStub = (document: unknown): boolean =>
+  [...walk(document)].some(
+    (element) =>
+      element.tagName === "meta" &&
+      element.attrs?.some((attr) => attr.name === "http-equiv" && attr.value === "refresh"),
+  );
+
+const isFramed = (document: unknown): boolean =>
+  [...walk(document)].some((element) => element.tagName === "header");
+
+test("every exported page is served, and framed unless it is a stub", async ({ request }) => {
+  // assets/ (copied MathJax trees and content files) and _next/ hold
+  // files, not site pages; both are excluded.
+  const files = [...htmlFiles(outDir)].filter((file) => {
+    const relative = path.relative(outDir, file);
+    return !relative.startsWith(`assets${path.sep}`) && !relative.startsWith(`_next${path.sep}`);
+  });
+  expect(files.length).toBeGreaterThan(200);
+
+  const failures: string[] = [];
+  for (const file of files) {
+    const url = getUrl(file);
+    const response = await request.get(url);
+    if (response.status() === 200) {
+      const document = parse(await response.text());
+      if (!isStub(document) && !isFramed(document)) {
+        failures.push(`${url}: served without the frame`);
+      }
+    } else {
+      failures.push(`${url}: served with status ${response.status()}`);
+    }
+  }
+  expect(failures).toEqual([]);
+});
