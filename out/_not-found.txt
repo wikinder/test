@@ -1,0 +1,35 @@
+1:"$Sreact.fragment"
+2:I[7080,[],""]
+3:I[8622,[],""]
+9:I[101,[],"OutletBoundary"]
+a:"$Sreact.suspense"
+c:"ViewportBoundary"
+d:I[101,[],"$c"]
+f:"MetadataBoundary"
+10:I[101,[],"$f"]
+12:"static/chunks/924-4a65ff6ad6b5bd92.js"
+13:"static/chunks/185-aaa1650be68d7d3a.js"
+14:"static/chunks/app/global-error-4d2482dbf4421679.js"
+15:I[3415,["924","$12","185","$13","219","$14"],"default"]
+:HL["/wikinder-site-test/_next/static/css/e004ad543b05f000.css","style"]
+6:X
+7:[["children",{"s":"__PAGE__","h":512,"d":{"r":["$","$1","c",{"children":[["$","div",null,{"lang":"en","dir":"ltr","children":[["$","title",null,{"children":"Page not found"}],["$","link",null,{"rel":"license","href":"https://creativecommons.org/licenses/by/4.0/"}],["$","a",null,{"href":"#main-content","className":"sr-only focus:not-sr-only focus:absolute focus:start-4 focus:top-4 focus:z-100 focus:bg-white focus:p-2 focus:underline","children":"Skip to content"}],"$L8"]}],[["$","link","0",{"rel":"stylesheet","href":"/wikinder-site-test/_next/static/css/e004ad543b05f000.css","precedence":"next","crossOrigin":"$undefined","nonce":"$undefined"}]],["$","$L9",null,{"children":["$","$a",null,{"name":"Next.MetadataOutlet","children":"$@b"}]}]]}],"p":false,"v":null}}]]
+5:[["children",{"s":"_not-found","h":512,"d":{"r":["$","$1","c",{"children":[null,["$","$L2",null,{"parallelRouterKey":"children","error":"$undefined","errorStyles":"$undefined","errorScripts":"$undefined","template":["$","$L3",null,{}],"templateStyles":"$undefined","templateScripts":"$undefined","notFound":"$undefined","forbidden":"$undefined","unauthorized":"$undefined"}]]}],"p":false,"v":"$6"},"c":"$Q7"}]]
+0:{"P":null,"c":["","_not-found"],"q":"","i":false,"t":{"t":{"s":"","h":528,"d":{"r":["$","$1","c",{"children":[null,["$","html",null,{"children":["$","body",null,{"children":["$","$L2",null,{"parallelRouterKey":"children","error":"$undefined","errorStyles":"$undefined","errorScripts":"$undefined","template":["$","$L3",null,{}],"templateStyles":"$undefined","templateScripts":"$undefined","notFound":[["$","div",null,{"lang":"en","dir":"ltr","children":[["$","title",null,{"children":"Page not found"}],["$","link",null,{"rel":"license","href":"https://creativecommons.org/licenses/by/4.0/"}],["$","a",null,{"href":"#main-content","className":"sr-only focus:not-sr-only focus:absolute focus:start-4 focus:top-4 focus:z-100 focus:bg-white focus:p-2 focus:underline","children":"Skip to content"}],"$L4"]}],[["$","link","0",{"rel":"stylesheet","href":"/wikinder-site-test/_next/static/css/e004ad543b05f000.css","precedence":"next","crossOrigin":"$undefined","nonce":"$undefined"}]]],"forbidden":"$undefined","unauthorized":"$undefined"}]}]}]]}],"p":false,"v":null},"c":"$Q5"},"h":{"r":["$","$1","h",{"children":[["$","meta",null,{"name":"robots","content":"noindex"}],["$","$Ld",null,{"children":"$Le"}],["$","$L10",null,{"children":[["$","div",null,{"hidden":true,"children":["$","$a",null,{"name":"Next.Metadata","children":"$L11"}]}],null]}],null]}],"p":false,"v":null}},"m":"$undefined","G":["$15",[["$","link","0",{"rel":"stylesheet","href":"/wikinder-site-test/_next/static/css/e004ad543b05f000.css","precedence":"next","crossOrigin":"$undefined","nonce":"$undefined"}]]],"S":true,"r":"$undefined","s":"$undefined","a":"$undefined","p":"$undefined","d":"$undefined","b":"74uj8n2C88UtizK38HWR4"}
+16:"static/chunks/8fdee2ba-b65c91c02208e4bb.js"
+17:"static/chunks/2393c4c4-201b9607b0933e61.js"
+18:"static/chunks/870a9364-9c06542c7ecaa96a.js"
+19:"static/chunks/927-aafde30667da6bdb.js"
+1a:"static/chunks/304-c490b7dee9bfeace.js"
+1b:"static/chunks/app/%5B%5B...segments%5D%5D/layout-95818ce56daf6719.js"
+1c:I[7989,["142","$16","266","$17","135","$18","924","$12","927","$19","304","$1a","90","$1b"],"default"]
+1d:"static/chunks/app/%5B%5B...segments%5D%5D/page-f20aa370babc42c2.js"
+1e:I[5060,["924","$12","145","$1d"],"default"]
+1f:I[6658,["924","$12","145","$1d"],"default"]
+20:I[6317,["142","$16","266","$17","135","$18","924","$12","927","$19","304","$1a","90","$1b"],"default"]
+6:C
+4:[null,[["$","$L1c",null,{"aiStrings":{"summarize":"Summarize this article","loading":"Loading the model…","send":"Send","error":"Something went wrong. Please try again.","message":"Message","float":"Float","dock":"Dock","fullscreen":"Full screen","minimize":"Minimize","retry":"Try again","user":"You","assistant":"Assistant"},"sidebarMenu":null,"header":["$","header",null,{"className":"mx-auto w-full max-w-prose","children":["$","nav",null,{"className":"flex flex-wrap items-baseline gap-x-6 gap-y-1 justify-between","children":[["$","$L1e",null,{"href":"/","children":"Wikinder"}],false]}]}],"footer":["$","footer",null,{"className":"mx-auto w-full max-w-prose","children":[[["$","p","p-0",{"children":["🧸 Content is available under ",["$","$L1e","a-0",{"href":"https://creativecommons.org/licenses/by/4.0/","children":"CC BY 4.0"}]," unless otherwise noted."]}]],["$","$L1e",null,{"href":"https://github.com/yuuki7/wikinder-github-wiki-js-test/wiki/Home","children":"Edit this page"}]]}],"children":["$","article",null,{"children":[["$","header",null,{"className":"relative","children":[["$","h1",null,{"className":"pe-11 text-4xl font-extrabold","children":"Page not found"}],["$","$L1f",null,{"className":"top-0"}]]}],["$","div",null,{"className":"prose mx-auto mt-8 w-full","children":["$","p",null,{"children":["$","$L1e",null,{"href":"/","children":"Wikinder"}]}]}]]}]}],["$","$L20",null,{}]]]
+8:[null,[["$","$L1c",null,{"aiStrings":{"summarize":"Summarize this article","loading":"Loading the model…","send":"Send","error":"Something went wrong. Please try again.","message":"Message","float":"Float","dock":"Dock","fullscreen":"Full screen","minimize":"Minimize","retry":"Try again","user":"You","assistant":"Assistant"},"sidebarMenu":null,"header":["$","header",null,{"className":"mx-auto w-full max-w-prose","children":["$","nav",null,{"className":"flex flex-wrap items-baseline gap-x-6 gap-y-1 justify-between","children":[["$","$L1e",null,{"href":"/","children":"Wikinder"}],false]}]}],"footer":["$","footer",null,{"className":"mx-auto w-full max-w-prose","children":["$4:1:0:props:footer:props:children:0",["$","$L1e",null,{"href":"https://github.com/yuuki7/wikinder-github-wiki-js-test/wiki/Home","children":"Edit this page"}]]}],"children":["$","article",null,{"children":[["$","header",null,{"className":"relative","children":[["$","h1",null,{"className":"pe-11 text-4xl font-extrabold","children":"Page not found"}],["$","$L1f",null,{"className":"top-0"}]]}],["$","div",null,{"className":"prose mx-auto mt-8 w-full","children":["$","p",null,{"children":["$","$L1e",null,{"href":"/","children":"Wikinder"}]}]}]]}]}],["$","$L20",null,{}]]]
+e:[["$","meta","0",{"charSet":"utf-8"}],["$","meta","1",{"name":"viewport","content":"width=device-width, initial-scale=1"}]]
+b:null
+11:[]

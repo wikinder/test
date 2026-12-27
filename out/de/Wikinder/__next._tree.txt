@@ -1,0 +1,4 @@
+:HL["/wikinder-site-test/_next/static/css/e004ad543b05f000.css","style"]
+2:[["children",{"s":"__PAGE__","h":160}]]
+1:[["children",{"s":{"n":"segments","t":"oc","k":"de/Wikinder","s":["_not-found","_global-error","robots.txt","sitemap.xml"]},"h":112,"c":"$Q2"}]]
+0:{"b":"74uj8n2C88UtizK38HWR4","t":{"t":{"s":"","h":80,"c":"$Q1"}}}

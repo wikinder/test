@@ -1,0 +1,40 @@
+1:"$Sreact.fragment"
+2:I[7080,[],""]
+3:I[8622,[],""]
+4:"static/chunks/8fdee2ba-b65c91c02208e4bb.js"
+5:"static/chunks/2393c4c4-201b9607b0933e61.js"
+6:"static/chunks/870a9364-9c06542c7ecaa96a.js"
+7:"static/chunks/924-4a65ff6ad6b5bd92.js"
+8:"static/chunks/927-aafde30667da6bdb.js"
+9:"static/chunks/304-c490b7dee9bfeace.js"
+a:"static/chunks/app/%5B%5B...segments%5D%5D/layout-95818ce56daf6719.js"
+b:I[7989,["142","$4","266","$5","135","$6","924","$7","927","$8","304","$9","90","$a"],"default"]
+c:"static/chunks/app/%5B%5B...segments%5D%5D/page-f20aa370babc42c2.js"
+d:I[5060,["924","$7","145","$c"],"default"]
+e:I[6658,["924","$7","145","$c"],"default"]
+f:I[6317,["142","$4","266","$5","135","$6","924","$7","927","$8","304","$9","90","$a"],"default"]
+14:"static/chunks/185-aaa1650be68d7d3a.js"
+15:"static/chunks/app/%5B%5B...segments%5D%5D/error-83248d9934ec61ec.js"
+16:I[5570,["185","$14","298","$15"],"default"]
+19:I[101,[],"OutletBoundary"]
+1a:"$Sreact.suspense"
+1d:"ViewportBoundary"
+1e:I[101,[],"$1d"]
+1f:"MetadataBoundary"
+20:I[101,[],"$1f"]
+21:I[5504,[],"IconMark"]
+:HL["/wikinder-site-test/_next/static/css/e004ad543b05f000.css","style"]
+11:X
+11:C
+12:X
+18:[["children",{"s":"__PAGE__","h":160,"d":{"r":["$","$1","c",{"children":[[["$","meta",null,{"httpEquiv":"refresh","content":"0; url=/ar/Bear-arithmetic"}],["$","p",null,{"children":["$","$Ld",null,{"href":"/ar/Bear-arithmetic","children":"إعادة التوجيه"}]}]],null,["$","$L19",null,{"children":["$","$1a",null,{"name":"Next.MetadataOutlet","children":"$@1b"}]}]]}],"p":"$@1c","v":null,"s":"$12"}}]]
+13:[["children",{"s":{"n":"segments","t":"oc","k":"ar/Math-of-blocks","s":["_not-found","_global-error","robots.txt","sitemap.xml"]},"h":112,"d":{"r":["$","$1","c",{"children":[[["$","link","0",{"rel":"stylesheet","href":"/wikinder-site-test/_next/static/css/e004ad543b05f000.css","precedence":"next"}]],["$","html",null,{"lang":"ar","dir":"rtl","children":[["$","head",null,{"children":["$","link",null,{"rel":"license","href":"https://creativecommons.org/licenses/by/4.0/"}]}],["$","body",null,{"children":[["$","a",null,{"href":"#main-content","className":"sr-only focus:not-sr-only focus:absolute focus:start-4 focus:top-4 focus:z-100 focus:bg-white focus:p-2 focus:underline","children":"انتقل إلى المحتوى"}],["$","$L2",null,{"parallelRouterKey":"children","error":"$16","errorStyles":[],"errorScripts":null,"template":["$","$L3",null,{}],"notFound":[["$","article",null,{"children":[["$","header",null,{"className":"relative","children":[["$","h1",null,{"className":"pe-11 text-4xl font-extrabold","children":"Page not found"}],["$","$Le",null,{"className":"top-0"}]]}],["$","div",null,{"className":"prose mx-auto mt-8 w-full","children":["$","p",null,{"children":["$","$Ld",null,{"href":"/","children":"Wikinder"}]}]}]]}],[]]}]]}]]}]]}],"p":"$@17","v":null,"s":"$12"},"c":"$Q18"}]]
+0:{"t":{"t":{"s":"","h":80,"d":{"r":["$","$1","c",{"children":[null,["$","$L2",null,{"parallelRouterKey":"children","template":["$","$L3",null,{}],"notFound":[["$","div",null,{"lang":"en","dir":"ltr","children":[["$","title",null,{"children":"Page not found"}],["$","link",null,{"rel":"license","href":"https://creativecommons.org/licenses/by/4.0/"}],["$","a",null,{"href":"#main-content","className":"sr-only focus:not-sr-only focus:absolute focus:start-4 focus:top-4 focus:z-100 focus:bg-white focus:p-2 focus:underline","children":"Skip to content"}],[null,[["$","$Lb",null,{"aiStrings":{"summarize":"Summarize this article","loading":"Loading the model…","send":"Send","error":"Something went wrong. Please try again.","message":"Message","float":"Float","dock":"Dock","fullscreen":"Full screen","minimize":"Minimize","retry":"Try again","user":"You","assistant":"Assistant"},"sidebarMenu":null,"header":["$","header",null,{"className":"mx-auto w-full max-w-prose","children":["$","nav",null,{"className":"flex flex-wrap items-baseline gap-x-6 gap-y-1 justify-between","children":[["$","$Ld",null,{"href":"/","children":"Wikinder"}],false]}]}],"footer":["$","footer",null,{"className":"mx-auto w-full max-w-prose","children":[[["$","p","p-0",{"children":["🧸 Content is available under ",["$","$Ld","a-0",{"href":"https://creativecommons.org/licenses/by/4.0/","children":"CC BY 4.0"}]," unless otherwise noted."]}]],["$","$Ld",null,{"href":"https://github.com/yuuki7/wikinder-github-wiki-js-test/wiki/Home","children":"Edit this page"}]]}],"children":["$","article",null,{"children":[["$","header",null,{"className":"relative","children":[["$","h1",null,{"className":"pe-11 text-4xl font-extrabold","children":"Page not found"}],["$","$Le",null,{"className":"top-0"}]]}],["$","div",null,{"className":"prose mx-auto mt-8 w-full","children":["$","p",null,{"children":["$","$Ld",null,{"href":"/","children":"Wikinder"}]}]}]]}]}],["$","$Lf",null,{}]]]]}],[["$","link","0",{"rel":"stylesheet","href":"/wikinder-site-test/_next/static/css/e004ad543b05f000.css","precedence":"next"}]]]}]]}],"p":"$@10","v":"$11","s":"$12"},"c":"$Q13"},"h":{"r":["$","$1","h",{"children":[null,["$","$L1e",null,{"children":[["$","meta","0",{"charSet":"utf-8"}],["$","meta","1",{"name":"viewport","content":"width=device-width, initial-scale=1"}]]}],["$","$L20",null,{"children":[["$","div",null,{"hidden":true,"children":["$","$1a",null,{"name":"Next.Metadata","children":[["$","title","0",{"children":"Math of blocks"}],["$","meta","1",{"name":"author","content":"Wikinder"}],["$","meta","2",{"name":"robots","content":"noindex, follow"}],["$","meta","3",{"name":"color-scheme","content":"light dark"}],["$","link","4",{"rel":"canonical","href":"https://yuuki7.github.io/wikinder-site-test/ar/Bear-arithmetic"}],["$","meta","5",{"name":"format-detection","content":"telephone=no"}],["$","link","6",{"rel":"icon","href":"/wikinder-site-test/assets/images/icon.jpg","type":"image/jpeg"}],["$","$L21","7",{}]]}]}],null]}],null]}],"p":"$@22","v":null,"s":"$12"}},"u":"$@23","b":"74uj8n2C88UtizK38HWR4"}
+1b:null
+12:300
+23:true
+12:C
+17:"$undefined"
+10:"$undefined"
+22:"$undefined"
+1c:"$undefined"
