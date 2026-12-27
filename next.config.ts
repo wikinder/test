@@ -5,6 +5,8 @@ import type { NextConfig } from "next";
 // exec nx check`); the build runs no lint pass of its own.
 const nextConfig: NextConfig = {
   output: "export",
+  // GitHub Pages project site: served under the repository name.
+  basePath: "/wikinder-site-test",
   // The workspace module ships TypeScript, which Next compiles only when
   // it is named here.
   transpilePackages: ["@wikinder/github-wiki"],

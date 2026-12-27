@@ -1,40 +1,40 @@
 {
   "$schema": "../node_modules/nx/schemas/project-schema.json",
-  "name": "md-to-html",
+  "name": "wikinder-site-test",
   "targets": {
     "build": {
       "executor": "nx:run-commands",
       "options": {
-        "command": "DATA_DIR=$PWD/../data pnpm run build",
-        "cwd": "md-to-html"
+        "command": "DATA_DIR=$PWD/data pnpm run build",
+        "cwd": "."
       }
     },
     "test": {
       "executor": "nx:run-commands",
       "options": {
         "command": "pnpm run test",
-        "cwd": "md-to-html"
+        "cwd": "."
       }
     },
     "test-changed": {
       "executor": "nx:run-commands",
       "options": {
         "command": "pnpm run test:changed",
-        "cwd": "md-to-html"
+        "cwd": "."
       }
     },
     "test-coverage": {
       "executor": "nx:run-commands",
       "options": {
         "command": "pnpm run test:coverage",
-        "cwd": "md-to-html"
+        "cwd": "."
       }
     },
     "test-mutation": {
       "executor": "nx:run-commands",
       "options": {
         "command": "pnpm run mutate",
-        "cwd": "md-to-html"
+        "cwd": "."
       }
     },
     "test-browser": {
@@ -42,14 +42,14 @@
       "executor": "nx:run-commands",
       "options": {
         "command": "pnpm run test:browser",
-        "cwd": "md-to-html"
+        "cwd": "."
       }
     },
     "test-browser-changed": {
       "executor": "nx:run-commands",
       "options": {
         "command": "pnpm run test:browser:changed",
-        "cwd": "md-to-html"
+        "cwd": "."
       }
     },
     "test-snapshot": {
@@ -57,7 +57,7 @@
       "executor": "nx:run-commands",
       "options": {
         "command": "pnpm run test:snapshot",
-        "cwd": "md-to-html",
+        "cwd": ".",
         "env": {
           "CI": "true"
         }
@@ -68,19 +68,19 @@
       "executor": "nx:run-commands",
       "options": {
         "command": "pnpm run test:snapshot:update",
-        "cwd": "md-to-html"
+        "cwd": "."
       }
     },
     "typecheck": {
       "executor": "nx:run-commands",
       "options": {
-        "command": "tsc -p md-to-html/tsconfig.json --noEmit"
+        "command": "tsc -p tsconfig.json --noEmit"
       }
     },
     "lint": {
       "executor": "nx:run-commands",
       "options": {
-        "command": "oxlint -c oxlint.json md-to-html"
+        "command": "oxlint -c oxlint.json src scripts test"
       }
     },
     "format": {

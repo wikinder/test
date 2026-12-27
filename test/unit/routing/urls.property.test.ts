@@ -4,7 +4,7 @@
 
 import assert from "node:assert/strict";
 import { test } from "vitest";
-import fc from "fast-check";
+import * as fc from "fast-check";
 import { escapeUrlPath, homeHref, pageHref } from "../../../src/routing/urls.ts";
 
 const encodable = fc.string().filter((s) => {

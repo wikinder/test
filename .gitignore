@@ -1,0 +1,9 @@
+.DS_Store
+.cache/
+.next/
+github-wiki
+data/md/
+node_modules/
+*.tsbuildinfo
+out/
+public/assets/js/

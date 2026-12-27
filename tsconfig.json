@@ -7,7 +7,11 @@
     "incremental": true,
     "isolatedModules": true,
     "jsx": "react-jsx",
-    "lib": ["dom", "dom.iterable", "esnext"],
+    "lib": [
+      "dom",
+      "dom.iterable",
+      "esnext"
+    ],
     "module": "esnext",
     "moduleResolution": "bundler",
     "noEmit": true,
@@ -24,7 +28,15 @@
     "target": "ES2022",
     "tsBuildInfoFile": "./.cache/tsconfig.tsbuildinfo"
   },
-  "exclude": ["node_modules", "out", "vendor", "reports", "test-results", ".cache"],
+  "exclude": [
+    "node_modules",
+    "out",
+    "vendor",
+    "reports",
+    "test-results",
+    ".cache",
+    "github-wiki"
+  ],
   "include": [
     "next-env.d.ts",
     "**/*.ts",

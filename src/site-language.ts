@@ -1,4 +1,4 @@
-import site from "../../data/site.json" with { type: "json" };
+import site from "../data/site.json" with { type: "json" };
 
 // The one src module importing data/site.json: client code gets the
 // fallback language without pulling in the Zod validator.

@@ -4,7 +4,7 @@
 
 import assert from "node:assert/strict";
 import { test } from "vitest";
-import fc from "fast-check";
+import * as fc from "fast-check";
 import { tocItems } from "../../../src/pipeline/toc.ts";
 import type { Heading } from "../../../src/pipeline/markdown.ts";
 

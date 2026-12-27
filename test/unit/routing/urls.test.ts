@@ -4,7 +4,7 @@
 
 import assert from "node:assert/strict";
 import { test } from "vitest";
-import site from "../../../../data/site.json" with { type: "json" };
+import site from "../../../data/site.json" with { type: "json" };
 import { absoluteUrl, escapeUrlPath, homeHref, pageHref } from "../../../src/routing/urls.ts";
 
 test("escapeUrlPath leaves a plain slug and escapes a segment", () => {

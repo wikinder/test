@@ -1,6 +1,6 @@
 import assert from "node:assert/strict";
 import { test } from "vitest";
-import fc from "fast-check";
+import * as fc from "fast-check";
 import { memoize } from "../../../src/platform/memoize.ts";
 
 test("one computation per key, shared by every caller", async () => {

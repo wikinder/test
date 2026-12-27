@@ -21,7 +21,7 @@ export interface Heading {
   text: string;
 }
 
-// Relative images are flattened to /assets/<basename>, sized to avoid
+// Relative images are flattened to /wikinder-site-test/assets/<basename>, sized to avoid
 // layout shift, and lazy-loaded. Missing files warn; the rewritten
 // reference still publishes.
 const images = (assetDir: string) => (tree: Root) => {
@@ -37,7 +37,7 @@ const images = (assetDir: string) => (tree: Root) => {
       return;
     }
     const name = path.basename(src);
-    node.properties.src = `/assets/${name}`;
+    node.properties.src = `/wikinder-site-test/assets/${name}`;
     node.properties.loading = "lazy";
     node.properties.decoding = "async";
     const assetPath = path.join(assetDir, decodeURIComponent(name));

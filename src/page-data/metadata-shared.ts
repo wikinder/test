@@ -22,7 +22,7 @@ export const organizationData = (): Record<string, string> => ({
 const fixedMetadata = {
   authors: [{ name: site.name }],
   formatDetection: { telephone: false },
-  icons: { icon: { url: "/assets/images/icon.jpg", type: "image/jpeg" } },
+  icons: { icon: { url: "/wikinder-site-test/assets/images/icon.jpg", type: "image/jpeg" } },
   other: { "color-scheme": "light dark" },
 } satisfies Metadata;
 

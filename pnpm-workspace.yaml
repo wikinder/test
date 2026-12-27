@@ -1,0 +1,13 @@
+packages:
+  - github-wiki
+
+# Latest versions deliberately: no release-age quarantine, so the
+# lockfile means the same thing on every machine.
+minimumReleaseAge: 0
+
+# Build scripts the install needs: Nx's native binary, the ONNX
+# runtime's native binding, and protobufjs's postinstall.
+allowBuilds:
+  nx: true
+  onnxruntime-node: true
+  protobufjs: true

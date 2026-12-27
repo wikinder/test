@@ -31,7 +31,7 @@ interface PageLink {
  * @returns The slug and the suffix, if this is a page link.
  */
 const pageLink = (href: string, supportedLanguages: readonly string[]): PageLink | null => {
-  if (!href.startsWith("/") || href.startsWith("//") || href.startsWith("/assets/")) {
+  if (!href.startsWith("/") || href.startsWith("//") || href.startsWith("/wikinder-site-test/assets/")) {
     return null;
   }
   const suffixAt = href.search(/[?#]/u);

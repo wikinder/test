@@ -4,7 +4,7 @@
 
 import assert from "node:assert/strict";
 import { test } from "vitest";
-import fc from "fast-check";
+import * as fc from "fast-check";
 import { articleRelations } from "../../../src/page-data/article-relations.ts";
 import { escapeUrlPath, pageHref } from "../../../src/routing/urls.ts";
 import { supportedLanguages } from "../../../src/site-config.ts";

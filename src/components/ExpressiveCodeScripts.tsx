@@ -2,7 +2,7 @@
 
 import { useEffect } from "react";
 
-const SRC = "/assets/js/expressive-code.js";
+const SRC = "/wikinder-site-test/assets/js/expressive-code.js";
 
 // Loads Expressive Code's copy-button modules once for the shell, so
 // framed pages share the one load.
