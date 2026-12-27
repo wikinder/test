@@ -1,26 +1,25 @@
 3:"$Sreact.fragment"
-4:"static/chunks/924-4a65ff6ad6b5bd92.js"
-5:"static/chunks/app/%5B%5B...segments%5D%5D/page-f20aa370babc42c2.js"
-6:I[4677,["924","$4","145","$5"],"default"]
-7:I[6658,["924","$4","145","$5"],"default"]
-8:I[6070,["924","$4","145","$5"],"default"]
-9:I[5060,["924","$4","145","$5"],"default"]
-a:I[101,[],"OutletBoundary"]
-b:"$Sreact.suspense"
-f:"ViewportBoundary"
-10:I[101,[],"$f"]
-11:"MetadataBoundary"
-12:I[101,[],"$11"]
-13:I[5504,[],"IconMark"]
+4:"static/chunks/761-d924e780639c7f44.js"
+5:"static/chunks/app/%5B%5B...segments%5D%5D/page-8f956087f4835034.js"
+6:I[4677,["761","$4","145","$5"],"default"]
+7:I[6070,["761","$4","145","$5"],"default"]
+8:I[5060,["761","$4","145","$5"],"default"]
+9:I[101,[],"OutletBoundary"]
+a:"$Sreact.suspense"
+e:"ViewportBoundary"
+f:I[101,[],"$e"]
+10:"MetadataBoundary"
+11:I[101,[],"$10"]
+12:I[5504,[],"IconMark"]
 :HL["https://github.com/user-attachments/assets/7cf8f779-d4b1-47f4-b3a6-9802af36563c","image"]
 :HL["https://github.com/user-attachments/assets/83e961bd-1860-402b-9d79-268dd5efb453","image"]
-e:X
-2:[["children",{"s":"__PAGE__","h":128,"d":{"r":["$","$3","c",{"children":[["$","article",null,{"children":[["$","header",null,{"className":"relative","children":[["$","h1",null,{"className":"pe-11 text-4xl font-extrabold","children":[["$","$L6",null,{"label":"Inhalt"}],"Wikinder"]}],["$","$L7",null,{"className":"top-0"}]]}],["$","$L8",null,{"hasMath":true,"articleKey":"de/Home","children":["$","div",null,{"className":"prose mx-auto mt-8 w-full","children":[["$","p","p-0",{"children":[["$","$L9","a-0",{"href":"/de/Wikinder","children":"Über Wikinder"}]," · ",["$","$L9","a-1",{"href":"https://linktr.ee/wikinder","children":"Linktree"}]]}],"\n",["$","p","p-1",{"children":"$$(a + b)^2 = a^2 + 2ab + b^2$"}],"\n",["$","img","img-0",{"src":"https://github.com/user-attachments/assets/7cf8f779-d4b1-47f4-b3a6-9802af36563c","alt":"Eine Rose aus Lego","width":115,"height":200}],"\n",["$","br","br-0",{}],"\n",["$","$L9","a-0",{"href":"LilyPond-sheet-music#row-row-row-your-boat","children":["\n  ",["$","img","img-0",{"src":"https://github.com/user-attachments/assets/83e961bd-1860-402b-9d79-268dd5efb453","alt":"Noten für \"Row, Row, Row Your Boat\"","width":454,"height":142}],"\n"]}],"\n",["$","h2","h2-0",{"id":"spender","children":"Spender"}],"\n",["$","ul","ul-0",{"children":["\n",["$","li","li-0",{"children":"Aoi Hirahara (平原 葵)"}],"\n"]}]]}]}]]}],null,["$","$La",null,{"children":["$","$b",null,{"name":"Next.MetadataOutlet","children":"$@c"}]}]]}],"p":"$@d","v":null,"s":"$e"}}]]
+d:X
+2:[["children",{"s":"__PAGE__","h":128,"d":{"r":["$","$3","c",{"children":[["$","article",null,{"children":[["$","header",null,{"className":"relative","children":["$","h1",null,{"className":"pe-11 text-4xl font-extrabold","children":[["$","$L6",null,{"label":"Inhalt"}],"Wikinder"]}]}],["$","$L7",null,{"hasMath":true,"articleKey":"de/Home","children":["$","div",null,{"className":"prose mx-auto mt-8 w-full","children":[["$","p","p-0",{"children":[["$","$L8","a-0",{"href":"/de/Wikinder","children":"Über Wikinder"}]," · ",["$","$L8","a-1",{"href":"https://linktr.ee/wikinder","children":"Linktree"}]]}],"\n",["$","p","p-1",{"children":"$$(a + b)^2 = a^2 + 2ab + b^2$"}],"\n",["$","img","img-0",{"src":"https://github.com/user-attachments/assets/7cf8f779-d4b1-47f4-b3a6-9802af36563c","alt":"Eine Rose aus Lego","width":115,"height":200}],"\n",["$","br","br-0",{}],"\n",["$","$L8","a-0",{"href":"LilyPond-sheet-music#row-row-row-your-boat","children":["\n  ",["$","img","img-0",{"src":"https://github.com/user-attachments/assets/83e961bd-1860-402b-9d79-268dd5efb453","alt":"Noten für \"Row, Row, Row Your Boat\"","width":454,"height":142}],"\n"]}],"\n",["$","h2","h2-0",{"id":"spender","children":"Spender"}],"\n",["$","ul","ul-0",{"children":["\n",["$","li","li-0",{"children":"Aoi Hirahara (平原 葵)"}],"\n"]}]]}]}]]}],null,["$","$L9",null,{"children":["$","$a",null,{"name":"Next.MetadataOutlet","children":"$@b"}]}]]}],"p":"$@c","v":null,"s":"$d"}}]]
 1:[["children",{"s":{"n":"segments","t":"oc","k":"de","s":["_not-found","_global-error","robots.txt","sitemap.xml"]},"h":48,"c":"$Q2"}]]
-0:{"t":{"t":{"s":"","h":80,"c":"$Q1"},"h":{"r":["$","$3","h",{"children":[null,["$","$L10",null,{"children":[["$","meta","0",{"charSet":"utf-8"}],["$","meta","1",{"name":"viewport","content":"width=device-width, initial-scale=1"}]]}],["$","$L12",null,{"children":[["$","div",null,{"hidden":true,"children":["$","$b",null,{"name":"Next.Metadata","children":[["$","title","0",{"children":"Wikinder"}],["$","meta","1",{"name":"author","content":"Wikinder"}],["$","meta","2",{"name":"color-scheme","content":"light dark"}],["$","link","3",{"rel":"canonical","href":"https://yuuki7.github.io/wikinder-site-test/de"}],["$","link","4",{"rel":"alternate","hrefLang":"ar","href":"https://yuuki7.github.io/wikinder-site-test/ar"}],["$","link","5",{"rel":"alternate","hrefLang":"de","href":"https://yuuki7.github.io/wikinder-site-test/de"}],["$","link","6",{"rel":"alternate","hrefLang":"en","href":"https://yuuki7.github.io/wikinder-site-test"}],["$","link","7",{"rel":"alternate","hrefLang":"ja","href":"https://yuuki7.github.io/wikinder-site-test/ja"}],["$","link","8",{"rel":"alternate","hrefLang":"zh","href":"https://yuuki7.github.io/wikinder-site-test/zh"}],["$","link","9",{"rel":"alternate","hrefLang":"zh-hant","href":"https://yuuki7.github.io/wikinder-site-test/zh-hant"}],["$","link","10",{"rel":"alternate","hrefLang":"x-default","href":"https://yuuki7.github.io/wikinder-site-test"}],["$","meta","11",{"name":"format-detection","content":"telephone=no"}],["$","meta","12",{"property":"og:title","content":"Wikinder"}],["$","meta","13",{"property":"og:url","content":"https://yuuki7.github.io/wikinder-site-test/de"}],["$","meta","14",{"property":"og:site_name","content":"Wikinder"}],["$","meta","15",{"property":"og:image","content":"https://yuuki7.github.io/wikinder-site-test/assets/images/icon.jpg"}],["$","meta","16",{"property":"og:image:type","content":"image/jpeg"}],["$","meta","17",{"property":"og:image:alt","content":"Wikinder"}],["$","meta","18",{"property":"og:type","content":"website"}],["$","meta","19",{"name":"twitter:card","content":"summary"}],["$","meta","20",{"name":"twitter:title","content":"Wikinder"}],["$","meta","21",{"name":"twitter:image","content":"https://yuuki7.github.io/wikinder-site-test/assets/images/icon.jpg"}],["$","link","22",{"rel":"icon","href":"/wikinder-site-test/assets/images/icon.jpg","type":"image/jpeg"}],["$","$L13","23",{}]]}]}],null]}],null]}],"p":"$@14","v":null,"s":"$e"}},"u":"$@15","b":"-Qqr3L6BBuIRpcOklLYgx"}
-c:null
-15:true
-e:300
-e:C
-14:"$undefined"
-d:"$undefined"
+0:{"t":{"t":{"s":"","h":80,"c":"$Q1"},"h":{"r":["$","$3","h",{"children":[null,["$","$Lf",null,{"children":[["$","meta","0",{"charSet":"utf-8"}],["$","meta","1",{"name":"viewport","content":"width=device-width, initial-scale=1"}]]}],["$","$L11",null,{"children":[["$","div",null,{"hidden":true,"children":["$","$a",null,{"name":"Next.Metadata","children":[["$","title","0",{"children":"Wikinder"}],["$","meta","1",{"name":"author","content":"Wikinder"}],["$","meta","2",{"name":"color-scheme","content":"light dark"}],["$","link","3",{"rel":"canonical","href":"https://yuuki7.github.io/wikinder-site-test/de"}],["$","link","4",{"rel":"alternate","hrefLang":"ar","href":"https://yuuki7.github.io/wikinder-site-test/ar"}],["$","link","5",{"rel":"alternate","hrefLang":"de","href":"https://yuuki7.github.io/wikinder-site-test/de"}],["$","link","6",{"rel":"alternate","hrefLang":"en","href":"https://yuuki7.github.io/wikinder-site-test"}],["$","link","7",{"rel":"alternate","hrefLang":"ja","href":"https://yuuki7.github.io/wikinder-site-test/ja"}],["$","link","8",{"rel":"alternate","hrefLang":"zh","href":"https://yuuki7.github.io/wikinder-site-test/zh"}],["$","link","9",{"rel":"alternate","hrefLang":"zh-hant","href":"https://yuuki7.github.io/wikinder-site-test/zh-hant"}],["$","link","10",{"rel":"alternate","hrefLang":"x-default","href":"https://yuuki7.github.io/wikinder-site-test"}],["$","meta","11",{"name":"format-detection","content":"telephone=no"}],["$","meta","12",{"property":"og:title","content":"Wikinder"}],["$","meta","13",{"property":"og:url","content":"https://yuuki7.github.io/wikinder-site-test/de"}],["$","meta","14",{"property":"og:site_name","content":"Wikinder"}],["$","meta","15",{"property":"og:image","content":"https://yuuki7.github.io/wikinder-site-test/assets/images/icon.jpg"}],["$","meta","16",{"property":"og:image:type","content":"image/jpeg"}],["$","meta","17",{"property":"og:image:alt","content":"Wikinder"}],["$","meta","18",{"property":"og:type","content":"website"}],["$","meta","19",{"name":"twitter:card","content":"summary"}],["$","meta","20",{"name":"twitter:title","content":"Wikinder"}],["$","meta","21",{"name":"twitter:image","content":"https://yuuki7.github.io/wikinder-site-test/assets/images/icon.jpg"}],["$","link","22",{"rel":"icon","href":"/wikinder-site-test/assets/images/icon.jpg","type":"image/jpeg"}],["$","$L12","23",{}]]}]}],null]}],null]}],"p":"$@13","v":null,"s":"$d"}},"u":"$@14","b":"mPnT6m28pO78f_bNTacoQ"}
+b:null
+14:true
+d:300
+d:C
+13:"$undefined"
+c:"$undefined"

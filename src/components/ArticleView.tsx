@@ -1,6 +1,5 @@
 import type { ArticlePageData } from "../page-data/route-view";
 import type { ArticleEntry } from "../pipeline/content.ts";
-import AiLauncher from "./ai/AiLauncher";
 import ArticleMeta from "./ArticleMeta";
 import TocToggle from "./toc/TocToggle";
 import Typeset from "./Typeset";
@@ -24,7 +23,6 @@ export default function ArticleView({
             its optional fields would pass explicit undefined values, which
             exactOptionalPropertyTypes rejects. */}
         <ArticleMeta {...data.meta}>
-          <AiLauncher className="top-1/2 -translate-y-1/2" />
         </ArticleMeta>
       </header>
 

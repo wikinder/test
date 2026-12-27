@@ -1,69 +1,67 @@
 3:"$Sreact.fragment"
-4:"static/chunks/924-4a65ff6ad6b5bd92.js"
-5:"static/chunks/app/%5B%5B...segments%5D%5D/page-f20aa370babc42c2.js"
-6:I[4677,["924","$4","145","$5"],"default"]
-7:I[6658,["924","$4","145","$5"],"default"]
-8:I[6070,["924","$4","145","$5"],"default"]
-9:I[5060,["924","$4","145","$5"],"default"]
-39:"ViewportBoundary"
+4:"static/chunks/761-d924e780639c7f44.js"
+5:"static/chunks/app/%5B%5B...segments%5D%5D/page-8f956087f4835034.js"
+6:I[4677,["761","$4","145","$5"],"default"]
+7:I[6070,["761","$4","145","$5"],"default"]
+8:I[5060,["761","$4","145","$5"],"default"]
+37:"ViewportBoundary"
+38:I[101,[],"$37"]
+39:"MetadataBoundary"
 3a:I[101,[],"$39"]
-3b:"MetadataBoundary"
-3c:I[101,[],"$3b"]
-3d:"$Sreact.suspense"
-3e:I[5504,[],"IconMark"]
-38:X
-2:[["children",{"s":"__PAGE__","h":128,"d":{"r":["$","$3","c",{"children":[["$","article",null,{"children":[["$","header",null,{"className":"relative","children":[["$","h1",null,{"className":"text-4xl font-extrabold","children":[["$","$L6",null,{"label":"المحتويات"}],"براهين الصيغ الرياضية النهائية"]}],[["$","p",null,{"className":"relative mt-2 pe-11 text-sm text-gray-500","children":[["$","span",null,{"children":["بقلم"," ","yuuki"]}]," · ",["$","time",null,{"dateTime":"2025-06-15T08:04:38Z","title":"2025-06-15T08:04:38Z","children":"15 يونيو 2025"}],[" · ",["$","time",null,{"data-modified":true,"dateTime":"2026-09-24T01:39:33Z","title":"2026-09-24T01:39:33Z","children":"24 سبتمبر 2026"}]],["$","$L7",null,{"className":"top-1/2 -translate-y-1/2"}]]}],["$","p",null,{"className":"mt-2 text-sm text-gray-500","children":["مترجم من الإنجليزية"," ",["$","a",null,{"href":"/Proofs-of-ultimate-math-formulas","children":"عرض الأصل"}]]}]]]}],["$","$L8",null,{"hasMath":true,"articleKey":"ar/Proofs-of-ultimate-math-formulas","children":["$","div",null,{"className":"prose mx-auto mt-8 w-full","children":[["$","p","p-0",{"children":["< ",["$","$L9","a-0",{"href":"/ar/Ultimate-math-formulas","children":"Ultimate math formulas"}]]}],"\n",["$","h2","h2-0",{"id":"التوسيع-والتحليل-إلى-عوامل","children":"التوسيع والتحليل إلى عوامل"}],"\n",["$","h2","h2-1",{"id":"الصيغة-التربيعية","children":"الصيغة التربيعية"}],"\n",["$","h2","h2-2",{"id":"قوانين-الأسس","children":"قوانين الأسس"}],"\n",["$","p","p-1",{"children":"ليكن $a$ و $b$ عددين حقيقيين، وليكن $m$ و $n$ عددين صحيحين موجبين."}],"\n",["$","p","p-2",{"children":["$","strong","strong-0",{"children":["تعريف (",["$","em","em-0",{"children":"الرفع إلى قوة"}],"):"]}]}],"\n",["$","p","p-3",{"children":"$$a^1 = a$ (التعريف 1)"}],"\n",["$","p","p-4",{"children":"$$a^{n + 1} = a^n a$ من أجل $n \\ge 1$ (التعريف 2)"}],"\n",["$","p","p-5",{"children":"بالاستقراء على $n$:"}],"\n",["$","details","details-0",{"children":["\n",["$","summary","summary-0",{"children":"حاصل ضرب القوى"}],"\n",["$","p","p-0",{"children":"$$a^m a^n = a^{m + n}$"}],"\n",["$","p","p-1",{"children":"حالة الأساس ($n = 1$):"}],"\n",["$","p","p-2",{"children":"$$a^m a^1 = a^m a$ (بحسب التعريف 1)"}],"\n",["$","p","p-3",{"children":"$$= a^{m + 1}$ (بحسب التعريف 2)"}],"\n",["$","p","p-4",{"children":"خطوة الاستقراء:"}],"\n",["$","p","p-5",{"children":"افترض أن $a^m a^n = a^{m + n}$. عندئذٍ:"}],"\n",["$","p","p-6",{"children":"$$a^m a^{n + 1} = a^m(a^n a)$ (بحسب التعريف 2)"}],"\n",["$","p","p-7",{"children":"$$= (a^m a^n)a$ (بالخاصية التجميعية)"}],"\n",["$","p","p-8",{"children":"$$= a^{m + n} a$ (بفرض الاستقراء)"}],"\n",["$","p","p-9",{"children":"$$= a^{(m + n) + 1}$ (بحسب التعريف 2)"}],"\n",["$","p","p-10",{"children":"$$= a^{m + (n + 1)}$ (بالخاصية التجميعية)"}],"\n"]}],"\n",["$","details","details-1",{"children":["\n",["$","summary","summary-0",{"children":"قوة قوة"}],"\n",["$","p","p-0",{"children":"$$(a^m)^n = a^{mn}$"}],"\n",["$","p","p-1",{"children":"حالة الأساس ($n = 1$):"}],"\n",["$","p","p-2",{"children":"$$(a^m)^1 = a^m$ (بحسب التعريف 1)"}],"\n",["$","p","p-3",{"children":"$$= a^{m \\cdot 1}$ (بالمتطابقة)"}],"\n",["$","p","p-4",{"children":"خطوة الاستقراء:"}],"\n",["$","p","p-5",{"children":"افترض أن $(a^m)^n = a^{mn}$. عندئذٍ:"}],"\n",["$","p","p-6",{"children":"$$(a^m)^{n + 1} = (a^m)^n a^m$ (بحسب التعريف 2)"}],"\n",["$","p","p-7",{"children":"$$= a^{mn} a^m$ (بفرض الاستقراء)"}],"\n",["$","p","p-8",{"children":"$$= a^{mn + m}$ (بحاصل ضرب القوى)"}],"\n",["$","p","p-9",{"children":"$$= a^{m(n + 1)}$ (بالخاصية التوزيعية)"}],"\n"]}],"\n",["$","details","details-2",{"children":["\n",["$","summary","summary-0",{"children":"قوة حاصل ضرب"}],"\n",["$","p","p-0",{"children":"$$(ab)^n = a^n b^n$"}],"\n",["$","p","p-1",{"children":"حالة الأساس ($n = 1$):"}],"\n",["$","p","p-2",{"children":"$$(ab)^1 = ab$ (بحسب التعريف 1)"}],"\n",["$","p","p-3",{"children":"$$= a^1 b^1$ (بحسب التعريف 1)"}],"\n",["$","p","p-4",{"children":"خطوة الاستقراء:"}],"\n",["$","p","p-5",{"children":"افترض أن $(ab)^n = a^n b^n$. عندئذٍ:"}],"\n",["$","p","p-6",{"children":"$$(ab)^{n + 1} = (ab)^n(ab)$ (بحسب التعريف 2)"}],"\n",["$","p","p-7",{"children":"$$= (a^n b^n)(ab)$ (بفرض الاستقراء)"}],"\n",["$","p","p-8",{"children":"$$= (a^n a)(b^n b)$ (بالخاصيتين التجميعية والتبديلية)"}],"\n","$La","\n"]}],"\n","$Lb","\n","$Lc","\n","$Ld","\n","$Le","\n","$Lf","\n","$L10","\n","$L11","\n","$L12","\n","$L13","\n","$L14","\n","$L15","\n","$L16","\n","$L17","\n","$L18","\n","$L19","\n","$L1a","\n","$L1b","\n","$L1c","\n","$L1d","\n","$L1e","\n","$L1f","\n","$L20","\n","$L21","\n","$L22","\n","$L23","\n","$L24","\n","$L25","\n","$L26","\n","$L27","\n","$L28","\n","$L29","\n","$L2a","\n","$L2b","\n","$L2c","\n","$L2d","\n","$L2e","\n","$L2f","\n","$L30","\n","$L31","\n","$L32","\n","$L33","\n","$L34","\n","$L35"]}]}]]}],null,"$L36"]}],"p":"$@37","v":null,"s":"$38"}}]]
+3b:"$Sreact.suspense"
+3c:I[5504,[],"IconMark"]
+36:X
+2:[["children",{"s":"__PAGE__","h":128,"d":{"r":["$","$3","c",{"children":[["$","article",null,{"children":[["$","header",null,{"className":"relative","children":[["$","h1",null,{"className":"text-4xl font-extrabold","children":[["$","$L6",null,{"label":"المحتويات"}],"براهين الصيغ الرياضية النهائية"]}],[["$","p",null,{"className":"relative mt-2 pe-11 text-sm text-gray-500","children":[["$","span",null,{"children":["بقلم"," ","yuuki"]}]," · ",["$","time",null,{"dateTime":"2025-06-15T08:04:38Z","title":"2025-06-15T08:04:38Z","children":"15 يونيو 2025"}],[" · ",["$","time",null,{"data-modified":true,"dateTime":"2026-09-24T01:39:33Z","title":"2026-09-24T01:39:33Z","children":"24 سبتمبر 2026"}]],"$undefined"]}],["$","p",null,{"className":"mt-2 text-sm text-gray-500","children":["مترجم من الإنجليزية"," ",["$","a",null,{"href":"/Proofs-of-ultimate-math-formulas","children":"عرض الأصل"}]]}]]]}],["$","$L7",null,{"hasMath":true,"articleKey":"ar/Proofs-of-ultimate-math-formulas","children":["$","div",null,{"className":"prose mx-auto mt-8 w-full","children":[["$","p","p-0",{"children":["< ",["$","$L8","a-0",{"href":"/ar/Ultimate-math-formulas","children":"Ultimate math formulas"}]]}],"\n",["$","h2","h2-0",{"id":"التوسيع-والتحليل-إلى-عوامل","children":"التوسيع والتحليل إلى عوامل"}],"\n",["$","h2","h2-1",{"id":"الصيغة-التربيعية","children":"الصيغة التربيعية"}],"\n",["$","h2","h2-2",{"id":"قوانين-الأسس","children":"قوانين الأسس"}],"\n",["$","p","p-1",{"children":"ليكن $a$ و $b$ عددين حقيقيين، وليكن $m$ و $n$ عددين صحيحين موجبين."}],"\n",["$","p","p-2",{"children":["$","strong","strong-0",{"children":["تعريف (",["$","em","em-0",{"children":"الرفع إلى قوة"}],"):"]}]}],"\n",["$","p","p-3",{"children":"$$a^1 = a$ (التعريف 1)"}],"\n",["$","p","p-4",{"children":"$$a^{n + 1} = a^n a$ من أجل $n \\ge 1$ (التعريف 2)"}],"\n",["$","p","p-5",{"children":"بالاستقراء على $n$:"}],"\n",["$","details","details-0",{"children":["\n",["$","summary","summary-0",{"children":"حاصل ضرب القوى"}],"\n",["$","p","p-0",{"children":"$$a^m a^n = a^{m + n}$"}],"\n",["$","p","p-1",{"children":"حالة الأساس ($n = 1$):"}],"\n",["$","p","p-2",{"children":"$$a^m a^1 = a^m a$ (بحسب التعريف 1)"}],"\n",["$","p","p-3",{"children":"$$= a^{m + 1}$ (بحسب التعريف 2)"}],"\n",["$","p","p-4",{"children":"خطوة الاستقراء:"}],"\n",["$","p","p-5",{"children":"افترض أن $a^m a^n = a^{m + n}$. عندئذٍ:"}],"\n",["$","p","p-6",{"children":"$$a^m a^{n + 1} = a^m(a^n a)$ (بحسب التعريف 2)"}],"\n",["$","p","p-7",{"children":"$$= (a^m a^n)a$ (بالخاصية التجميعية)"}],"\n",["$","p","p-8",{"children":"$$= a^{m + n} a$ (بفرض الاستقراء)"}],"\n",["$","p","p-9",{"children":"$$= a^{(m + n) + 1}$ (بحسب التعريف 2)"}],"\n",["$","p","p-10",{"children":"$$= a^{m + (n + 1)}$ (بالخاصية التجميعية)"}],"\n"]}],"\n",["$","details","details-1",{"children":["\n",["$","summary","summary-0",{"children":"قوة قوة"}],"\n",["$","p","p-0",{"children":"$$(a^m)^n = a^{mn}$"}],"\n",["$","p","p-1",{"children":"حالة الأساس ($n = 1$):"}],"\n",["$","p","p-2",{"children":"$$(a^m)^1 = a^m$ (بحسب التعريف 1)"}],"\n",["$","p","p-3",{"children":"$$= a^{m \\cdot 1}$ (بالمتطابقة)"}],"\n",["$","p","p-4",{"children":"خطوة الاستقراء:"}],"\n",["$","p","p-5",{"children":"افترض أن $(a^m)^n = a^{mn}$. عندئذٍ:"}],"\n",["$","p","p-6",{"children":"$$(a^m)^{n + 1} = (a^m)^n a^m$ (بحسب التعريف 2)"}],"\n",["$","p","p-7",{"children":"$$= a^{mn} a^m$ (بفرض الاستقراء)"}],"\n",["$","p","p-8",{"children":"$$= a^{mn + m}$ (بحاصل ضرب القوى)"}],"\n",["$","p","p-9",{"children":"$$= a^{m(n + 1)}$ (بالخاصية التوزيعية)"}],"\n"]}],"\n",["$","details","details-2",{"children":["\n",["$","summary","summary-0",{"children":"قوة حاصل ضرب"}],"\n",["$","p","p-0",{"children":"$$(ab)^n = a^n b^n$"}],"\n",["$","p","p-1",{"children":"حالة الأساس ($n = 1$):"}],"\n",["$","p","p-2",{"children":"$$(ab)^1 = ab$ (بحسب التعريف 1)"}],"\n",["$","p","p-3",{"children":"$$= a^1 b^1$ (بحسب التعريف 1)"}],"\n",["$","p","p-4",{"children":"خطوة الاستقراء:"}],"\n",["$","p","p-5",{"children":"افترض أن $(ab)^n = a^n b^n$. عندئذٍ:"}],"\n",["$","p","p-6",{"children":"$$(ab)^{n + 1} = (ab)^n(ab)$ (بحسب التعريف 2)"}],"\n",["$","p","p-7",{"children":"$$= (a^n b^n)(ab)$ (بفرض الاستقراء)"}],"\n",["$","p","p-8",{"children":"$$= (a^n a)(b^n b)$ (بالخاصيتين التجميعية والتبديلية)"}],"\n",["$","p","p-9",{"children":"$$= a^{n + 1} b^{n + 1}$ (بحسب التعريف 2)"}],"\n"]}],"\n","$L9","\n","$La","\n","$Lb","\n","$Lc","\n","$Ld","\n","$Le","\n","$Lf","\n","$L10","\n","$L11","\n","$L12","\n","$L13","\n","$L14","\n","$L15","\n","$L16","\n","$L17","\n","$L18","\n","$L19","\n","$L1a","\n","$L1b","\n","$L1c","\n","$L1d","\n","$L1e","\n","$L1f","\n","$L20","\n","$L21","\n","$L22","\n","$L23","\n","$L24","\n","$L25","\n","$L26","\n","$L27","\n","$L28","\n","$L29","\n","$L2a","\n","$L2b","\n","$L2c","\n","$L2d","\n","$L2e","\n","$L2f","\n","$L30","\n","$L31","\n","$L32","\n","$L33"]}]}]]}],null,"$L34"]}],"p":"$@35","v":null,"s":"$36"}}]]
 1:[["children",{"s":{"n":"segments","t":"oc","k":"ar/Proofs-of-ultimate-math-formulas","s":["_not-found","_global-error","robots.txt","sitemap.xml"]},"h":48,"c":"$Q2"}]]
-0:{"t":{"t":{"s":"","h":80,"c":"$Q1"},"h":{"r":["$","$3","h",{"children":[null,["$","$L3a",null,{"children":[["$","meta","0",{"charSet":"utf-8"}],["$","meta","1",{"name":"viewport","content":"width=device-width, initial-scale=1"}]]}],["$","$L3c",null,{"children":[["$","div",null,{"hidden":true,"children":["$","$3d",null,{"name":"Next.Metadata","children":[["$","title","0",{"children":"براهين الصيغ الرياضية النهائية"}],["$","meta","1",{"name":"author","content":"yuuki"}],["$","meta","2",{"name":"color-scheme","content":"light dark"}],["$","link","3",{"rel":"canonical","href":"https://yuuki7.github.io/wikinder-site-test/ar/Proofs-of-ultimate-math-formulas"}],["$","link","4",{"rel":"alternate","hrefLang":"ar","href":"https://yuuki7.github.io/wikinder-site-test/ar/Proofs-of-ultimate-math-formulas"}],["$","link","5",{"rel":"alternate","hrefLang":"de","href":"https://yuuki7.github.io/wikinder-site-test/de/Proofs-of-ultimate-math-formulas"}],["$","link","6",{"rel":"alternate","hrefLang":"en","href":"https://yuuki7.github.io/wikinder-site-test/Proofs-of-ultimate-math-formulas"}],["$","link","7",{"rel":"alternate","hrefLang":"ja","href":"https://yuuki7.github.io/wikinder-site-test/ja/Proofs-of-ultimate-math-formulas"}],["$","link","8",{"rel":"alternate","hrefLang":"zh","href":"https://yuuki7.github.io/wikinder-site-test/zh/Proofs-of-ultimate-math-formulas"}],["$","link","9",{"rel":"alternate","hrefLang":"zh-hant","href":"https://yuuki7.github.io/wikinder-site-test/zh-hant/Proofs-of-ultimate-math-formulas"}],["$","link","10",{"rel":"alternate","hrefLang":"x-default","href":"https://yuuki7.github.io/wikinder-site-test/Proofs-of-ultimate-math-formulas"}],["$","meta","11",{"name":"format-detection","content":"telephone=no"}],["$","meta","12",{"property":"og:title","content":"براهين الصيغ الرياضية النهائية"}],["$","meta","13",{"property":"og:url","content":"https://yuuki7.github.io/wikinder-site-test/ar/Proofs-of-ultimate-math-formulas"}],["$","meta","14",{"property":"og:site_name","content":"Wikinder"}],["$","meta","15",{"property":"og:image","content":"https://yuuki7.github.io/wikinder-site-test/assets/images/icon.jpg"}],["$","meta","16",{"property":"og:image:type","content":"image/jpeg"}],["$","meta","17",{"property":"og:image:alt","content":"Wikinder"}],["$","meta","18",{"property":"og:type","content":"article"}],["$","meta","19",{"property":"article:published_time","content":"2025-06-15T08:04:38Z"}],["$","meta","20",{"property":"article:modified_time","content":"2026-09-24T01:39:33Z"}],["$","meta","21",{"property":"article:author","content":"yuuki"}],["$","meta","22",{"name":"twitter:card","content":"summary"}],["$","meta","23",{"name":"twitter:title","content":"براهين الصيغ الرياضية النهائية"}],["$","meta","24",{"name":"twitter:image","content":"https://yuuki7.github.io/wikinder-site-test/assets/images/icon.jpg"}],["$","link","25",{"rel":"icon","href":"/wikinder-site-test/assets/images/icon.jpg","type":"image/jpeg"}],["$","$L3e","26",{}]]}]}],null]}],null]}],"p":"$@3f","v":null,"s":"$38"}},"u":"$@40","b":"-Qqr3L6BBuIRpcOklLYgx"}
-41:I[101,[],"OutletBoundary"]
-a:["$","p","p-9",{"children":"$$= a^{n + 1} b^{n + 1}$ (بحسب التعريف 2)"}]
-b:["$","h2","h2-3",{"id":"قوانين-اللوغاريتمات","children":"قوانين اللوغاريتمات"}]
-c:["$","p","p-6",{"children":"ليكن $a, b, M, N, x > 0$ و $n$ أعدادًا حقيقية، مع $a, b \\ne 1$. وبما أن اللوغاريتم هو معكوس الرفع إلى قوة، فإن لدينا"}]
-d:["$","p","p-7",{"children":"$$\\log_a(a^x) = a^{\\log_a x} = x$،"}]
-e:["$","p","p-8",{"children":"تمامًا مثل $f^{-1}(f(x)) = f(f^{-1}(x)) = x$. وباستخدام ذلك:"}]
-f:["$","p","p-9",{"children":"$$\\log_a(MN) = \\log_a(a^{\\log_a M} a^{\\log_a N}) = \\log_a(a^{\\log_a M + \\log_a N}) = \\log_a M + \\log_a N$"}]
-10:["$","p","p-10",{"children":"$$\\log_a(M^n) = \\log_a((a^{\\log_a M})^n) = \\log_a(a^{n \\log_a M}) = n \\log_a M$"}]
-11:["$","p","p-11",{"children":"$$\\log_a M = \\displaystyle \\frac{\\log_a M \\cdot \\log_b a}{\\log_b a} = \\frac{\\log_b(a^{\\log_a M})}{\\log_b a} = \\frac{\\log_b M}{\\log_b a}$"}]
-12:["$","h2","h2-4",{"id":"الكسور","children":"الكسور"}]
-13:["$","h2","h2-5",{"id":"أنظمة-المعادلات-الخطية","children":"أنظمة المعادلات الخطية"}]
-14:["$","h2","h2-6",{"id":"المتتاليات","children":"المتتاليات"}]
-15:["$","h2","h2-7",{"id":"المشتقات","children":"المشتقات"}]
-16:["$","h2","h2-8",{"id":"المتطابقات-المثلثية","children":"المتطابقات المثلثية"}]
-17:["$","h3","h3-0",{"id":"متطابقة-فيثاغورس","children":"متطابقة فيثاغورس"}]
-18:["$","h3","h3-1",{"id":"صيغ-الجمع","children":"صيغ الجمع"}]
-19:["$","p","p-12",{"children":"$$\\cos(\\alpha + \\beta) + i \\sin(\\alpha + \\beta) = e^{i(\\alpha + \\beta)}$"}]
-1a:["$","p","p-13",{"children":"$$= e^{i\\alpha} e^{i\\beta}$"}]
-1b:["$","p","p-14",{"children":"$$= (\\cos \\alpha + i \\sin \\alpha)(\\cos \\beta + i \\sin \\beta)$"}]
-1c:["$","p","p-15",{"children":"$$= (\\cos \\alpha \\cos \\beta - \\sin \\alpha \\sin \\beta) + i(\\sin \\alpha \\cos \\beta + \\cos \\alpha \\sin \\beta)$"}]
-1d:["$","h3","h3-2",{"id":"صيغ-الزاوية-المضاعفة","children":"صيغ الزاوية المضاعفة"}]
-1e:["$","p","p-16",{"children":"$$\\sin 2\\theta = \\sin(\\theta + \\theta) = \\sin \\theta \\cos \\theta + \\cos \\theta \\sin \\theta = 2 \\sin \\theta \\cos \\theta$"}]
-1f:["$","p","p-17",{"children":"$$\\cos 2\\theta = \\cos(\\theta + \\theta) = \\cos \\theta \\cos \\theta - \\sin \\theta \\sin \\theta = \\cos^2 \\theta - \\sin^2 \\theta$"}]
-20:["$","p","p-18",{"children":"$$\\cos^2 \\theta - \\sin^2 \\theta = (1 - \\sin^2 \\theta) - \\sin^2 \\theta = 1 - 2 \\sin^2 \\theta$"}]
-21:["$","p","p-19",{"children":"$$\\cos^2 \\theta - \\sin^2 \\theta = \\cos^2 \\theta - (1 - \\cos^2 \\theta) = 2 \\cos^2 \\theta - 1$"}]
-22:["$","h3","h3-3",{"id":"صيغ-الزوايا-المتعددة","children":"صيغ الزوايا المتعددة"}]
-23:["$","p","p-20",{"children":"$$\\cos n\\theta + i \\sin n\\theta = (\\cos \\theta + i \\sin \\theta)^n = \\displaystyle \\sum_{k = 0}^n \\binom{n}{k} \\cos^{n - k} \\theta \\, i^k \\sin^k \\theta$"}]
-24:["$","h2","h2-9",{"id":"صيغة-أويلر","children":"صيغة أويلر"}]
-25:["$","p","p-21",{"children":"ليكن $e^{ix} = f + ig$ (المعادلة 1)."}]
-26:["$","p","p-22",{"children":"باشتقاق الطرفين بالنسبة إلى $x$:"}]
-27:["$","p","p-23",{"children":"$$(e^{ix})' = (f + ig)'$"}]
-28:["$","p","p-24",{"children":"$$ie^{ix} = f' + ig'$ (المعادلة 2)"}]
-29:["$","p","p-25",{"children":"بتعويض المعادلة 1 في الطرف الأيسر:"}]
-2a:["$","p","p-26",{"children":"$$i(f + ig) = f' + ig'$"}]
-2b:["$","p","p-27",{"children":"$$-g + if = f' + ig'$"}]
-2c:["$","p","p-28",{"children":"بمساواة الجزأين الحقيقي والتخيلي في الطرفين:"}]
-2d:["$","p","p-29",{"children":"$$-g = f'$"}]
-2e:["$","p","p-30",{"children":"$$f = g'$"}]
-2f:["$","p","p-31",{"children":"ويمكن إعادة كتابة ذلك على النحو التالي:"}]
-30:["$","p","p-32",{"children":"$$f'' = -f$"}]
-31:["$","p","p-33",{"children":"$$g'' = -g$"}]
-32:["$","p","p-34",{"children":"هذه معادلات تفاضلية من الدرجة الثانية بشروط ابتدائية $f(0) = 1$ و $f'(0) = 0$ و $g(0) = 0$ و $g'(0) = 1$، يتم الحصول عليها بتعويض $x = 0$ في المعادلتين 1 و 2. والحلول الوحيدة هي:"}]
-33:["$","p","p-35",{"children":"$$f = \\cos x$"}]
-34:["$","p","p-36",{"children":"$$g = \\sin x$"}]
-35:["$","p","p-37",{"children":["$","$L9","a-0",{"href":"/ar/Math","children":"#math"}]}]
-36:["$","$L41",null,{"children":["$","$3d",null,{"name":"Next.MetadataOutlet","children":"$@42"}]}]
-40:true
-42:null
-38:300
-38:C
-3f:"$undefined"
-37:"$undefined"
+0:{"t":{"t":{"s":"","h":80,"c":"$Q1"},"h":{"r":["$","$3","h",{"children":[null,["$","$L38",null,{"children":[["$","meta","0",{"charSet":"utf-8"}],["$","meta","1",{"name":"viewport","content":"width=device-width, initial-scale=1"}]]}],["$","$L3a",null,{"children":[["$","div",null,{"hidden":true,"children":["$","$3b",null,{"name":"Next.Metadata","children":[["$","title","0",{"children":"براهين الصيغ الرياضية النهائية"}],["$","meta","1",{"name":"author","content":"yuuki"}],["$","meta","2",{"name":"color-scheme","content":"light dark"}],["$","link","3",{"rel":"canonical","href":"https://yuuki7.github.io/wikinder-site-test/ar/Proofs-of-ultimate-math-formulas"}],["$","link","4",{"rel":"alternate","hrefLang":"ar","href":"https://yuuki7.github.io/wikinder-site-test/ar/Proofs-of-ultimate-math-formulas"}],["$","link","5",{"rel":"alternate","hrefLang":"de","href":"https://yuuki7.github.io/wikinder-site-test/de/Proofs-of-ultimate-math-formulas"}],["$","link","6",{"rel":"alternate","hrefLang":"en","href":"https://yuuki7.github.io/wikinder-site-test/Proofs-of-ultimate-math-formulas"}],["$","link","7",{"rel":"alternate","hrefLang":"ja","href":"https://yuuki7.github.io/wikinder-site-test/ja/Proofs-of-ultimate-math-formulas"}],["$","link","8",{"rel":"alternate","hrefLang":"zh","href":"https://yuuki7.github.io/wikinder-site-test/zh/Proofs-of-ultimate-math-formulas"}],["$","link","9",{"rel":"alternate","hrefLang":"zh-hant","href":"https://yuuki7.github.io/wikinder-site-test/zh-hant/Proofs-of-ultimate-math-formulas"}],["$","link","10",{"rel":"alternate","hrefLang":"x-default","href":"https://yuuki7.github.io/wikinder-site-test/Proofs-of-ultimate-math-formulas"}],["$","meta","11",{"name":"format-detection","content":"telephone=no"}],["$","meta","12",{"property":"og:title","content":"براهين الصيغ الرياضية النهائية"}],["$","meta","13",{"property":"og:url","content":"https://yuuki7.github.io/wikinder-site-test/ar/Proofs-of-ultimate-math-formulas"}],["$","meta","14",{"property":"og:site_name","content":"Wikinder"}],["$","meta","15",{"property":"og:image","content":"https://yuuki7.github.io/wikinder-site-test/assets/images/icon.jpg"}],["$","meta","16",{"property":"og:image:type","content":"image/jpeg"}],["$","meta","17",{"property":"og:image:alt","content":"Wikinder"}],["$","meta","18",{"property":"og:type","content":"article"}],["$","meta","19",{"property":"article:published_time","content":"2025-06-15T08:04:38Z"}],["$","meta","20",{"property":"article:modified_time","content":"2026-09-24T01:39:33Z"}],["$","meta","21",{"property":"article:author","content":"yuuki"}],["$","meta","22",{"name":"twitter:card","content":"summary"}],["$","meta","23",{"name":"twitter:title","content":"براهين الصيغ الرياضية النهائية"}],["$","meta","24",{"name":"twitter:image","content":"https://yuuki7.github.io/wikinder-site-test/assets/images/icon.jpg"}],["$","link","25",{"rel":"icon","href":"/wikinder-site-test/assets/images/icon.jpg","type":"image/jpeg"}],["$","$L3c","26",{}]]}]}],null]}],null]}],"p":"$@3d","v":null,"s":"$36"}},"u":"$@3e","b":"mPnT6m28pO78f_bNTacoQ"}
+3f:I[101,[],"OutletBoundary"]
+9:["$","h2","h2-3",{"id":"قوانين-اللوغاريتمات","children":"قوانين اللوغاريتمات"}]
+a:["$","p","p-6",{"children":"ليكن $a, b, M, N, x > 0$ و $n$ أعدادًا حقيقية، مع $a, b \\ne 1$. وبما أن اللوغاريتم هو معكوس الرفع إلى قوة، فإن لدينا"}]
+b:["$","p","p-7",{"children":"$$\\log_a(a^x) = a^{\\log_a x} = x$،"}]
+c:["$","p","p-8",{"children":"تمامًا مثل $f^{-1}(f(x)) = f(f^{-1}(x)) = x$. وباستخدام ذلك:"}]
+d:["$","p","p-9",{"children":"$$\\log_a(MN) = \\log_a(a^{\\log_a M} a^{\\log_a N}) = \\log_a(a^{\\log_a M + \\log_a N}) = \\log_a M + \\log_a N$"}]
+e:["$","p","p-10",{"children":"$$\\log_a(M^n) = \\log_a((a^{\\log_a M})^n) = \\log_a(a^{n \\log_a M}) = n \\log_a M$"}]
+f:["$","p","p-11",{"children":"$$\\log_a M = \\displaystyle \\frac{\\log_a M \\cdot \\log_b a}{\\log_b a} = \\frac{\\log_b(a^{\\log_a M})}{\\log_b a} = \\frac{\\log_b M}{\\log_b a}$"}]
+10:["$","h2","h2-4",{"id":"الكسور","children":"الكسور"}]
+11:["$","h2","h2-5",{"id":"أنظمة-المعادلات-الخطية","children":"أنظمة المعادلات الخطية"}]
+12:["$","h2","h2-6",{"id":"المتتاليات","children":"المتتاليات"}]
+13:["$","h2","h2-7",{"id":"المشتقات","children":"المشتقات"}]
+14:["$","h2","h2-8",{"id":"المتطابقات-المثلثية","children":"المتطابقات المثلثية"}]
+15:["$","h3","h3-0",{"id":"متطابقة-فيثاغورس","children":"متطابقة فيثاغورس"}]
+16:["$","h3","h3-1",{"id":"صيغ-الجمع","children":"صيغ الجمع"}]
+17:["$","p","p-12",{"children":"$$\\cos(\\alpha + \\beta) + i \\sin(\\alpha + \\beta) = e^{i(\\alpha + \\beta)}$"}]
+18:["$","p","p-13",{"children":"$$= e^{i\\alpha} e^{i\\beta}$"}]
+19:["$","p","p-14",{"children":"$$= (\\cos \\alpha + i \\sin \\alpha)(\\cos \\beta + i \\sin \\beta)$"}]
+1a:["$","p","p-15",{"children":"$$= (\\cos \\alpha \\cos \\beta - \\sin \\alpha \\sin \\beta) + i(\\sin \\alpha \\cos \\beta + \\cos \\alpha \\sin \\beta)$"}]
+1b:["$","h3","h3-2",{"id":"صيغ-الزاوية-المضاعفة","children":"صيغ الزاوية المضاعفة"}]
+1c:["$","p","p-16",{"children":"$$\\sin 2\\theta = \\sin(\\theta + \\theta) = \\sin \\theta \\cos \\theta + \\cos \\theta \\sin \\theta = 2 \\sin \\theta \\cos \\theta$"}]
+1d:["$","p","p-17",{"children":"$$\\cos 2\\theta = \\cos(\\theta + \\theta) = \\cos \\theta \\cos \\theta - \\sin \\theta \\sin \\theta = \\cos^2 \\theta - \\sin^2 \\theta$"}]
+1e:["$","p","p-18",{"children":"$$\\cos^2 \\theta - \\sin^2 \\theta = (1 - \\sin^2 \\theta) - \\sin^2 \\theta = 1 - 2 \\sin^2 \\theta$"}]
+1f:["$","p","p-19",{"children":"$$\\cos^2 \\theta - \\sin^2 \\theta = \\cos^2 \\theta - (1 - \\cos^2 \\theta) = 2 \\cos^2 \\theta - 1$"}]
+20:["$","h3","h3-3",{"id":"صيغ-الزوايا-المتعددة","children":"صيغ الزوايا المتعددة"}]
+21:["$","p","p-20",{"children":"$$\\cos n\\theta + i \\sin n\\theta = (\\cos \\theta + i \\sin \\theta)^n = \\displaystyle \\sum_{k = 0}^n \\binom{n}{k} \\cos^{n - k} \\theta \\, i^k \\sin^k \\theta$"}]
+22:["$","h2","h2-9",{"id":"صيغة-أويلر","children":"صيغة أويلر"}]
+23:["$","p","p-21",{"children":"ليكن $e^{ix} = f + ig$ (المعادلة 1)."}]
+24:["$","p","p-22",{"children":"باشتقاق الطرفين بالنسبة إلى $x$:"}]
+25:["$","p","p-23",{"children":"$$(e^{ix})' = (f + ig)'$"}]
+26:["$","p","p-24",{"children":"$$ie^{ix} = f' + ig'$ (المعادلة 2)"}]
+27:["$","p","p-25",{"children":"بتعويض المعادلة 1 في الطرف الأيسر:"}]
+28:["$","p","p-26",{"children":"$$i(f + ig) = f' + ig'$"}]
+29:["$","p","p-27",{"children":"$$-g + if = f' + ig'$"}]
+2a:["$","p","p-28",{"children":"بمساواة الجزأين الحقيقي والتخيلي في الطرفين:"}]
+2b:["$","p","p-29",{"children":"$$-g = f'$"}]
+2c:["$","p","p-30",{"children":"$$f = g'$"}]
+2d:["$","p","p-31",{"children":"ويمكن إعادة كتابة ذلك على النحو التالي:"}]
+2e:["$","p","p-32",{"children":"$$f'' = -f$"}]
+2f:["$","p","p-33",{"children":"$$g'' = -g$"}]
+30:["$","p","p-34",{"children":"هذه معادلات تفاضلية من الدرجة الثانية بشروط ابتدائية $f(0) = 1$ و $f'(0) = 0$ و $g(0) = 0$ و $g'(0) = 1$، يتم الحصول عليها بتعويض $x = 0$ في المعادلتين 1 و 2. والحلول الوحيدة هي:"}]
+31:["$","p","p-35",{"children":"$$f = \\cos x$"}]
+32:["$","p","p-36",{"children":"$$g = \\sin x$"}]
+33:["$","p","p-37",{"children":["$","$L8","a-0",{"href":"/ar/Math","children":"#math"}]}]
+34:["$","$L3f",null,{"children":["$","$3b",null,{"name":"Next.MetadataOutlet","children":"$@40"}]}]
+3e:true
+40:null
+36:300
+36:C
+3d:"$undefined"
+35:"$undefined"

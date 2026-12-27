@@ -1,6 +1,5 @@
 import { site } from "../site-config";
 import type { HomePageData } from "../page-data/home-page-data";
-import AiLauncher from "./ai/AiLauncher";
 import TocToggle from "./toc/TocToggle";
 import Typeset from "./Typeset";
 
@@ -13,7 +12,6 @@ export default function HomeView({ language, data }: { language: string; data: H
           <TocToggle label={data.ui.contents} />
           {site.name}
         </h1>
-        <AiLauncher className="top-0" />
       </header>
 
       <Typeset hasMath={data.hasMath} articleKey={`${language}/Home`}>

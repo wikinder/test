@@ -1,6 +1,6 @@
 import type { ReactNode } from "react";
 import { defaultLanguage } from "../../site-config";
-import { type UiStrings, getAiStrings } from "../../i18n/ui";
+import type { UiStrings } from "../../i18n/ui";
 import { type FooterData } from "../../page-data/page-data-shared";
 import { homePageData } from "../../page-data/home-page-data";
 import { articleJsonLd } from "../../page-data/article-metadata";
@@ -49,7 +49,6 @@ function FramedRoute({
         // omitted under exactOptionalPropertyTypes: passing
         // isHome={undefined} explicitly would not type-check.
         {...(isHome ? { isHome: true } : {})}
-        aiStrings={getAiStrings(ui)}
         sidebarMenu={sidebarMenu}
         footer={footer}
       >

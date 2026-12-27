@@ -1,26 +1,14 @@
 "use client";
 
 import { createContext, useContext, useMemo, type ReactNode } from "react";
-import type { ActorRefFrom } from "xstate";
-import type { AiPlacement } from "../../frame/frame-machine.ts";
-import type { frameMachine } from "../../frame/frame-machine";
 
-// Commands and snapshot are separate contexts; useFrame joins them for
-// consumers that need both.
+// The contents drawer state, shared by the toggle and the drawer.
 export interface FrameStateValue {
-  placement: AiPlacement;
   drawerOpen: boolean;
-  narrowScreen: boolean;
-  actorRef: ActorRefFrom<typeof frameMachine>;
-  // The contents toggle at the title stands only where the menu has no place
-  // in the layout: a page with no menu has nothing to open, and where the
-  // sidebar stands the menu needs no toggle.
   tocToggleShown: boolean;
 }
 
 export interface FrameActionsValue {
-  setPlacement: (placement: AiPlacement) => void;
-  toggleAi: () => void;
   setDrawerOpen: (open: boolean) => void;
 }
 
@@ -43,24 +31,11 @@ export function FrameContextProvider({
   );
 }
 
-export const useFrameState = (): FrameStateValue => {
-  const value = useContext(FrameStateContext);
-  if (!value) {
-    throw new Error("useFrameState outside the frame");
-  }
-  return value;
-};
-
-export const useFrameActions = (): FrameActionsValue => {
-  const value = useContext(FrameActionsContext);
-  if (!value) {
-    throw new Error("useFrameActions outside the frame");
-  }
-  return value;
-};
-
 export const useFrame = (): FrameStateValue & FrameActionsValue => {
-  const state = useFrameState();
-  const actions = useFrameActions();
+  const state = useContext(FrameStateContext);
+  const actions = useContext(FrameActionsContext);
+  if (!state || !actions) {
+    throw new Error("useFrame outside the frame");
+  }
   return useMemo(() => ({ ...state, ...actions }), [state, actions]);
 };
