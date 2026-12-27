@@ -1,4 +1,4 @@
-:HL["/wikinder-site-test/_next/static/css/e004ad543b05f000.css","style"]
+:HL["/wikinder-site-test/_next/static/css/fb11c33796bd598e.css","style"]
 :HL["https://github.com/user-attachments/assets/7d7767f2-2492-4822-83c8-8797451b9e24","image"]
 :HL["https://github.com/user-attachments/assets/7d96d059-0763-4a47-8f74-2811a09a5f31","image"]
 :HL["https://github.com/user-attachments/assets/be3b4182-b1a1-4644-94a9-80b04926db49","image"]
@@ -8,4 +8,4 @@
 :HL["https://github.com/user-attachments/assets/76e9724f-63a1-4842-bd8f-1a2ca06f2bd8","image"]
 2:[["children",{"s":"__PAGE__","h":128}]]
 1:[["children",{"s":{"n":"segments","t":"oc","k":"ja/Chinese-characters-with-the-most-strokes","s":["_not-found","_global-error","robots.txt","sitemap.xml"]},"h":48,"c":"$Q2"}]]
-0:{"b":"74uj8n2C88UtizK38HWR4","t":{"t":{"s":"","h":80,"c":"$Q1"}}}
+0:{"b":"-Qqr3L6BBuIRpcOklLYgx","t":{"t":{"s":"","h":80,"c":"$Q1"}}}

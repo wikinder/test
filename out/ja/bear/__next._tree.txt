@@ -1,5 +1,5 @@
-:HL["/wikinder-site-test/_next/static/css/e004ad543b05f000.css","style"]
+:HL["/wikinder-site-test/_next/static/css/fb11c33796bd598e.css","style"]
 :HL["https://github.com/user-attachments/assets/1f21b5bc-458f-4139-b1a9-81e24f2ec116","image"]
 2:[["children",{"s":"__PAGE__","h":128}]]
 1:[["children",{"s":{"n":"segments","t":"oc","k":"ja/bear","s":["_not-found","_global-error","robots.txt","sitemap.xml"]},"h":48,"c":"$Q2"}]]
-0:{"b":"74uj8n2C88UtizK38HWR4","t":{"t":{"s":"","h":80,"c":"$Q1"}}}
+0:{"b":"-Qqr3L6BBuIRpcOklLYgx","t":{"t":{"s":"","h":80,"c":"$Q1"}}}

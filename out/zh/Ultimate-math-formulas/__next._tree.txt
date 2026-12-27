@@ -1,4 +1,4 @@
-:HL["/wikinder-site-test/_next/static/css/e004ad543b05f000.css","style"]
+:HL["/wikinder-site-test/_next/static/css/fb11c33796bd598e.css","style"]
 2:[["children",{"s":"__PAGE__","h":128}]]
 1:[["children",{"s":{"n":"segments","t":"oc","k":"zh/Ultimate-math-formulas","s":["_not-found","_global-error","robots.txt","sitemap.xml"]},"h":48,"c":"$Q2"}]]
-0:{"b":"74uj8n2C88UtizK38HWR4","t":{"t":{"s":"","h":80,"c":"$Q1"}}}
+0:{"b":"-Qqr3L6BBuIRpcOklLYgx","t":{"t":{"s":"","h":80,"c":"$Q1"}}}

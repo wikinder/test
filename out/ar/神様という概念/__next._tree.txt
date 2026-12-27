@@ -1,4 +1,4 @@
-:HL["/wikinder-site-test/_next/static/css/e004ad543b05f000.css","style"]
+:HL["/wikinder-site-test/_next/static/css/fb11c33796bd598e.css","style"]
 2:[["children",{"s":"__PAGE__","h":128}]]
 1:[["children",{"s":{"n":"segments","t":"oc","k":"ar/%E7%A5%9E%E6%A7%98%E3%81%A8%E3%81%84%E3%81%86%E6%A6%82%E5%BF%B5","s":["_not-found","_global-error","robots.txt","sitemap.xml"]},"h":48,"c":"$Q2"}]]
-0:{"b":"74uj8n2C88UtizK38HWR4","t":{"t":{"s":"","h":80,"c":"$Q1"}}}
+0:{"b":"-Qqr3L6BBuIRpcOklLYgx","t":{"t":{"s":"","h":80,"c":"$Q1"}}}
