@@ -6,7 +6,7 @@ import { mathJaxConfig } from "../mathjax-config";
 // MathJax typesetting for one article body, loaded only when the content
 // contains mathematics. Served from the site itself: the build copies
 // MathJax and its fonts into the assets.
-const MATHJAX_STARTUP_SRC = "/wikinder-site-test/assets/mathjax/startup.js";
+const MATHJAX_STARTUP_SRC = "/test/assets/mathjax/startup.js";
 
 interface MathJaxGlobal {
   startup?: { promise?: Promise<unknown> };

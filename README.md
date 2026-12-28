@@ -1,8 +1,8 @@
-# wikinder-site-test
+# test
 
 [WIP] The Wikinder site prototype: renders the GFM exported by
 `@wikinder/github-wiki` as a static HTML site, deployed to GitHub Pages at
-https://yuuki7.github.io/wikinder-site-test/ by the workflow in
+https://wikinder.github.io/test/ by the workflow in
 `.github/workflows/deploy.yml` on every push to `main`.
 
 The NPM module is a workspace package at `github-wiki/`: in CI the workflow

@@ -25,7 +25,7 @@ test("every sitemap URL and alternate resolves to a served path in the route tab
   assert.ok(items.length >= 2);
 
   for (const item of items) {
-    const pathname = new URL(item.url).pathname.replace(/^\/wikinder-site-test/u, "") || "/";
+    const pathname = new URL(item.url).pathname.replace(/^\/test/u, "") || "/";
     assert.ok(served.has(pathname), `sitemap url ${item.url} not in servedPaths`);
     assert.ok(item.url.startsWith(baseUrl));
 
@@ -33,7 +33,7 @@ test("every sitemap URL and alternate resolves to a served path in the route tab
     assert.ok(languages);
     for (const [lang, href] of Object.entries(languages)) {
       assert.ok(href, `alternate ${lang} missing href`);
-      const altPath = new URL(href).pathname.replace(/^\/wikinder-site-test/u, "") || "/";
+      const altPath = new URL(href).pathname.replace(/^\/test/u, "") || "/";
       assert.ok(served.has(altPath), `alternate ${lang} (${href}) not in servedPaths`);
     }
   }
@@ -77,7 +77,7 @@ test("the sitemap's first entry is the default home, with every home as alternat
   const items = buildSitemap(table, fabricatedConfig);
   assert.equal(items.length, 1);
   const home = items[0]!;
-  assert.equal(new URL(home.url).pathname, "/wikinder-site-test");
+  assert.equal(new URL(home.url).pathname, "/test");
   assert.deepEqual(home.alternates?.languages, {
     en: site.url,
     de: `${site.url}/de`,
@@ -116,7 +116,7 @@ test("article groups are ordered by modified date, newest first, slug breaking t
   const items = buildSitemap(table, fabricatedConfig);
   assert.deepEqual(
     items.slice(1).map((item) => new URL(item.url).pathname),
-    ["/wikinder-site-test/Newest", "/wikinder-site-test/Alpha", "/wikinder-site-test/Beta"],
+    ["/test/Newest", "/test/Alpha", "/test/Beta"],
   );
   assert.equal(items[1]!.lastModified, "2026-03-01T00:00:00Z");
 });
@@ -153,7 +153,7 @@ test("an article's base is its original version, and alternates follow the decla
     ],
   ]);
   const items = buildSitemap(table, fabricatedConfig);
-  const page = items.find((item) => new URL(item.url).pathname === "/wikinder-site-test/Page")!;
+  const page = items.find((item) => new URL(item.url).pathname === "/test/Page")!;
   assert.ok(page);
   assert.equal(page.lastModified, "2026-01-01T00:00:00Z");
   const languages = page.alternates?.languages;
@@ -175,7 +175,7 @@ test("an article with only a translation stands on that version", () => {
     ],
   ]);
   const items = buildSitemap(table, fabricatedConfig);
-  const only = items.find((item) => new URL(item.url).pathname === "/wikinder-site-test/ja/Only")!;
+  const only = items.find((item) => new URL(item.url).pathname === "/test/ja/Only")!;
   assert.ok(only);
   const onlyLanguages = only.alternates?.languages;
   assert.ok(onlyLanguages);

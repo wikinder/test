@@ -1,4 +1,4 @@
-:HL["/wikinder-site-test/_next/static/css/ab7471a8e944d623.css","style"]
+:HL["/test/_next/static/css/ab7471a8e944d623.css","style"]
 :HL["https://github.com/user-attachments/assets/727acd2b-b227-45c6-9b14-2ddbdb03c87e","image"]
 :HL["https://github.com/user-attachments/assets/b75ba8e0-116c-4de8-b894-a12487d3bd31","image"]
 :HL["https://github.com/user-attachments/assets/8ad61977-3cb8-4fd4-b7fd-bd54a893ccd7","image"]

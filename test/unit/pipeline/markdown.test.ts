@@ -168,7 +168,7 @@ test("a relative image is served from the assets, at its own size", async () => 
   await withAssets({ "dot.png": ONE_PIXEL_PNG }, async (assetDir) => {
     const { tree } = await processMarkdown("![alt](dot.png)", assetDir);
     const [img] = elements(tree, "img");
-    assert.equal(img!.properties?.src, "/wikinder-site-test/assets/dot.png");
+    assert.equal(img!.properties?.src, "/test/assets/dot.png");
     assert.equal(img!.properties?.loading, "lazy");
     assert.equal(img!.properties?.decoding, "async");
     assert.equal(img!.properties?.width, 1);
@@ -180,7 +180,7 @@ test("a missing image is still rewritten, without dimensions", async () => {
   await withAssets({}, async (assetDir) => {
     const { tree } = await processMarkdown("![alt](nope.png)", assetDir);
     const [img] = elements(tree, "img");
-    assert.equal(img!.properties?.src, "/wikinder-site-test/assets/nope.png");
+    assert.equal(img!.properties?.src, "/test/assets/nope.png");
     assert.equal(img!.properties?.width, undefined);
     assert.equal(img!.properties?.height, undefined);
   });

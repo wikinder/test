@@ -6,7 +6,7 @@ import type { NextConfig } from "next";
 const nextConfig: NextConfig = {
   output: "export",
   // GitHub Pages project site: served under the repository name.
-  basePath: "/wikinder-site-test",
+  basePath: "/test",
   // The workspace module ships TypeScript, which Next compiles only when
   // it is named here.
   transpilePackages: ["@wikinder/github-wiki"],

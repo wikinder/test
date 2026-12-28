@@ -1,4 +1,4 @@
-:HL["/wikinder-site-test/_next/static/css/ab7471a8e944d623.css","style"]
+:HL["/test/_next/static/css/ab7471a8e944d623.css","style"]
 :HL["https://cdn.jsdelivr.net/gh/yuuki7/sheetmusic/happy/happy.svg","image"]
 :HL["https://cdn.jsdelivr.net/gh/yuuki7/sheetmusic/row/row.svg","image"]
 :HL["https://cdn.jsdelivr.net/gh/yuuki7/sheetmusic/twinkle/twinkle.svg","image"]

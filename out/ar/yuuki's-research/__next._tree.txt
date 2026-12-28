@@ -1,4 +1,4 @@
-:HL["/wikinder-site-test/_next/static/css/ab7471a8e944d623.css","style"]
+:HL["/test/_next/static/css/ab7471a8e944d623.css","style"]
 :HL["https://github.com/user-attachments/assets/d1cb0492-afd6-4d54-b0da-ab61ca5ddc18","image"]
 2:[["children",{"s":"__PAGE__","h":160}]]
 1:[["children",{"s":{"n":"segments","t":"oc","k":"ar/yuuki's-research","s":["_not-found","_global-error","robots.txt","sitemap.xml"]},"h":112,"c":"$Q2"}]]

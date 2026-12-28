@@ -13,7 +13,7 @@ test("buildMetadata with a title alone declares the fixed parts", () => {
   assert.deepEqual(metadata.authors, [{ name: site.name }]);
   assert.deepEqual(metadata.formatDetection, { telephone: false });
   assert.deepEqual(metadata.icons, {
-    icon: { url: "/wikinder-site-test/assets/images/icon.jpg", type: "image/jpeg" },
+    icon: { url: "/test/assets/images/icon.jpg", type: "image/jpeg" },
   });
   assert.deepEqual(metadata.other, { "color-scheme": "light dark" });
   // Nothing beyond the title was given: no languages, no canonical,
@@ -138,7 +138,7 @@ test("a redirect stub's metadata is its title, canonical target and noindex", ()
   assert.deepEqual(metadata.alternates?.canonical, absoluteUrl("/ja/New-name"));
   assert.deepEqual(metadata.robots, { index: false, follow: true });
   assert.deepEqual(metadata.icons, {
-    icon: { url: "/wikinder-site-test/assets/images/icon.jpg", type: "image/jpeg" },
+    icon: { url: "/test/assets/images/icon.jpg", type: "image/jpeg" },
   });
   assert.equal(metadata.openGraph, undefined);
 });

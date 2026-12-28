@@ -41,8 +41,8 @@ export const mathJaxConfig: MathJaxConfig = {
     // Local font packages: the base MathJax resolves fonts against, and the
     // Euler extension beside it.
     paths: {
-      fonts: "/wikinder-site-test/assets/mathjax-fonts",
-      "mathjax-euler-extension": "/wikinder-site-test/assets/mathjax-euler-extension",
+      fonts: "/test/assets/mathjax-fonts",
+      "mathjax-euler-extension": "/test/assets/mathjax-euler-extension",
     },
   },
 
